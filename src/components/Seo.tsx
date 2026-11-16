@@ -46,6 +46,7 @@ export default function Seo({ title, description, image, noindex, jsonLd }: SeoP
     const img = image ?? DEFAULT_IMAGE;
 
     document.title = fullTitle;
+    upsertMeta('title', fullTitle);
     upsertMeta('description', desc);
     upsertMeta('keywords', site.keywords);
     upsertMeta('robots', noindex ? 'noindex,nofollow' : 'index,follow');

@@ -6,15 +6,15 @@ import { PawIcon, ArrowRightIcon, HeartIcon } from './Icons';
 const heroImages = [
   {
     src: 'https://images.unsplash.com/photo-1606214174585-fe31582dc6ee?auto=format&fit=crop&w=1400&q=70',
-    alt: 'A fluffy white Maine Coon cat resting peacefully',
+    alt: 'Fluffy white Maine Coon kitten for sale from our Evansville, IN cattery',
   },
   {
     src: 'https://images.unsplash.com/photo-1574158622682-e40e69881006?auto=format&fit=crop&w=1400&q=70',
-    alt: 'A majestic brown Maine Coon gazing into the distance',
+    alt: 'Brown tabby Maine Coon cat raised at our home cattery in Evansville, Indiana',
   },
   {
     src: 'https://images.unsplash.com/photo-1596854407944-bf87f6fdd49e?auto=format&fit=crop&w=1400&q=70',
-    alt: 'A gentle Maine Coon curled up in a cosy home',
+    alt: 'Home-raised Maine Coon kitten relaxing in a family home in Evansville, IN',
   },
 ];
 

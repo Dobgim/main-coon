@@ -75,7 +75,7 @@ export default function CatSlideshow() {
           {/* Background image with Ken Burns zoom */}
           <motion.img
             src={slides[current].image}
-            alt={slides[current].eyebrow}
+            alt={`${slides[current].eyebrow.replace('Meet ', '')}, a Maine Coon kitten from our Evansville, IN cattery`}
             className="h-full w-full object-cover"
             initial={{ scale: 1.08 }}
             animate={{ scale: 1 }}

@@ -64,7 +64,7 @@ export default function Help() {
           <div className="overflow-hidden rounded-[2.5rem] shadow-lift ring-1 ring-black/5">
             <img
               src="https://images.unsplash.com/photo-1561948955-570b270e7c36?auto=format&fit=crop&w=900&q=70"
-              alt="A content Maine Coon being cared for"
+              alt="Healthy Maine Coon cared for at our Evansville, IN cattery"
               loading="lazy"
               className="h-full w-full object-cover"
             />

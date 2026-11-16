@@ -191,13 +191,13 @@ export default function Home() {
           >
             <img
               src="https://images.unsplash.com/photo-1574158622682-e40e69881006?auto=format&fit=crop&w=700&q=70"
-              alt="Maine Coon cat being cared for by a volunteer"
+              alt="Maine Coon kitten being raised cage-free at our Evansville, IN home cattery"
               loading="lazy"
               className="absolute right-0 top-0 h-4/5 w-3/4 rounded-[2rem] object-cover shadow-lift"
             />
             <img
               src="https://images.unsplash.com/photo-1596854407944-bf87f6fdd49e?auto=format&fit=crop&w=500&q=70"
-              alt="Happy Maine Coon in a loving home"
+              alt="Happy Maine Coon cat in a loving Tri-State family home"
               loading="lazy"
               className="absolute bottom-0 left-0 h-2/5 w-2/5 rounded-[1.5rem] object-cover shadow-lift ring-4 ring-cream"
             />

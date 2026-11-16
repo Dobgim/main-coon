@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import type { Cat } from '@/types';
 import { getOptimizedImageUrl } from '@/lib/image-utils';
+import { catImageAlt } from '@/lib/seoText';
 import {
   HeartIcon,
   MaleIcon,
@@ -37,7 +38,7 @@ export default function CatCard({ cat }: { cat: Cat }) {
         <Link to={`/cats/${cat.id}`} aria-label={`View ${cat.name}`}>
           <img
             src={getOptimizedImageUrl(cat.images[0], 500, 70)}
-            alt={`${cat.name}, a ${cat.color} Maine Coon`}
+            alt={catImageAlt(cat.name, cat.color)}
             loading="lazy"
             className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110"
           />

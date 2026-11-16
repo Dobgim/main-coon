@@ -1,9 +1,11 @@
+import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import Seo from '@/components/Seo';
 import pageMeta from '@/data/pageMeta.json';
 import PageHero from '@/components/PageHero';
 import { blogPosts } from '@/data/blog';
+import { fetchPublishedPosts } from '@/lib/blogDb';
 import { site } from '@/data/site';
 
 const heroImg = 'https://images.unsplash.com/photo-1596854407944-bf87f6fdd49e?auto=format&fit=crop&w=1400&q=70';
@@ -18,7 +20,13 @@ const cardVariants = {
 };
 
 export default function Blog() {
-  const publishedPosts = blogPosts.filter(p => p.published);
+  // Built-in guides render immediately; posts written in the dashboard are merged in.
+  const [publishedPosts, setPublishedPosts] = useState(() =>
+    blogPosts.filter((p) => p.published).sort((a, b) => b.date.localeCompare(a.date)),
+  );
+  useEffect(() => {
+    fetchPublishedPosts().then(setPublishedPosts).catch(() => {});
+  }, []);
 
   const blogPageSchema = {
     '@context': 'https://schema.org',
@@ -85,7 +93,7 @@ export default function Blog() {
                 <Link to={`/blog/${post.slug}`} aria-label={`Read ${post.title}`}>
                   <img
                     src={post.image}
-                    alt=""
+                    alt={post.title}
                     loading="lazy"
                     className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
                   />

@@ -1,14 +1,29 @@
+import { useEffect, useState } from 'react';
 import { Link, useParams, Navigate } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import Seo from '@/components/Seo';
 import PageHero from '@/components/PageHero';
-import { blogPosts } from '@/data/blog';
+import { blogPosts, type BlogPost as Post } from '@/data/blog';
+import { fetchPublishedPost } from '@/lib/blogDb';
+import PageLoader from '@/components/PageLoader';
 import { site } from '@/data/site';
 
 export default function BlogPost() {
   const { slug } = useParams<{ slug: string }>();
-  const post = blogPosts.find((p) => p.slug === slug);
+  // Built-in guides are available instantly; dashboard posts load from the database.
+  const builtIn = blogPosts.find((p) => p.slug === slug && p.published) ?? null;
+  const [post, setPost] = useState<Post | null | undefined>(builtIn ?? undefined);
 
+  useEffect(() => {
+    if (!slug) return;
+    let alive = true;
+    fetchPublishedPost(slug).then((p) => alive && setPost(p));
+    return () => {
+      alive = false;
+    };
+  }, [slug]);
+
+  if (post === undefined) return <PageLoader />;
   if (!post) {
     return <Navigate to="/404" replace />;
   }

@@ -1,6 +1,7 @@
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
+import { markdownToHtml } from '../src/lib/markdown.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -134,6 +135,35 @@ function parseBlogPosts() {
 }
 
 // Fetch cats from Supabase, fallback to seed cats
+/** Published posts written in the admin dashboard (blog_posts table). */
+async function getDbPosts(env) {
+  const { supabaseUrl, supabaseAnonKey } = env;
+  if (!supabaseUrl || !supabaseAnonKey) return [];
+  try {
+    const url = `${supabaseUrl}/rest/v1/blog_posts?select=*&published=eq.true&order=published_at.desc`;
+    const res = await fetch(url, {
+      headers: { apikey: supabaseAnonKey, Authorization: `Bearer ${supabaseAnonKey}` },
+    });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const rows = await res.json();
+    console.log(`[prerender] Fetched ${rows.length} dashboard blog posts.`);
+    return rows.map((r) => ({
+      slug: r.slug,
+      title: r.title,
+      date: r.published_at,
+      modified: (r.updated_at || r.published_at || '').slice(0, 10),
+      author: r.author || 'Royal Maine Coon Kittens',
+      excerpt: r.excerpt || '',
+      content: markdownToHtml(r.content || ''),
+      image: r.image || '',
+      imageAlt: r.image_alt || r.title,
+    }));
+  } catch (err) {
+    console.warn(`[prerender] Dashboard blog posts not loaded (${err.message}). Run supabase/blog_migration.sql if you haven't.`);
+    return [];
+  }
+}
+
 async function getCats(env) {
   const { supabaseUrl, supabaseAnonKey } = env;
   if (!supabaseUrl || !supabaseAnonKey) {
@@ -164,6 +194,7 @@ async function getCats(env) {
       published: r.published,
       status: r.status,
       age_label: r.age_label || '',
+      age_group: r.age_group || '',
       gender: r.gender || '',
       personality: r.personality || [],
       vet_checked: r.vet_checked,
@@ -368,7 +399,7 @@ function webPage(type, name, description, url, extra = {}) {
 }
 
 // Mirrors src/lib/seoText.ts — keep titles <= 60 and descriptions <= 155 chars.
-const TITLE_MAX = 60;
+const TITLE_MAX = 70;
 const DESC_MAX = 155;
 
 function clampAtWord(text, max) {
@@ -395,8 +426,47 @@ function fitDescription(text) {
 }
 
 function shortColor(color) {
-  const first = String(color || '').split(/[,(;.]/)[0].trim();
+  // Drop anything after "Maine Coon" so titles don't repeat the breed name.
+  const first = String(color || '').split(/[,(;.]|\bmaine\b/i)[0].trim();
   return first.length > 30 ? clampAtWord(first, 30) : first;
+}
+
+function isAdult(ageGroup) {
+  return ageGroup === 'Adult' || ageGroup === 'Senior';
+}
+
+function catSeoTitle(name, color, ageGroup) {
+  const c = shortColor(color);
+  const noun = isAdult(ageGroup) ? 'Cat' : 'Kitten';
+  const candidates = [
+    `${name}: ${c} Maine Coon ${noun} for Sale in Evansville, IN`,
+    `${name}: ${c} Maine Coon ${noun} for Sale | Evansville`,
+    `${name}: ${c} Maine Coon ${noun} for Sale`,
+    `${name}: Maine Coon ${noun} for Sale in Evansville, IN`,
+    `${name}: Maine Coon ${noun} for Sale`,
+  ];
+  return candidates.find((t) => t.length <= TITLE_MAX) ?? clampAtWord(candidates[candidates.length - 1], TITLE_MAX);
+}
+
+function catSeoDescription(cat) {
+  const c = shortColor(cat.color).toLowerCase();
+  const noun = isAdult(cat.age_group) ? 'Maine Coon cat' : 'Maine Coon kitten';
+  const who = [String(cat.gender || '').toLowerCase(), c].filter(Boolean).join(' ');
+  const age = String(cat.age_label || '').trim() ? `, ${String(cat.age_label).trim()},` : '';
+  if (cat.status === 'Adopted') {
+    return fitDescription(`${cat.name}, a ${who} ${noun}, has found a home. See our other Maine Coon kittens for sale in Evansville, IN: health-tested parents, written guarantee.`);
+  }
+  const price = cat.adoption_fee ? ` for $${Number(cat.adoption_fee).toLocaleString('en-US')}` : '';
+  return fitDescription(`${cat.name} is a ${who} ${noun}${age} for sale in Evansville, IN${price}. Vet-checked, microchipped, DNA health-tested parents. Pickup or delivery.`);
+}
+
+function catImageAlt(name, color, index = 0) {
+  const base = `${name}, ${shortColor(color).toLowerCase()} Maine Coon kitten for sale in Evansville, IN`;
+  return index > 0 ? `${base} (photo ${index + 1})` : base;
+}
+
+function imgTag(src, alt) {
+  return `<img src="${esc(src)}" alt="${esc(alt)}" loading="lazy" style="max-width:100%;height:auto;border-radius:12px" />`;
 }
 
 function loadLocations() {
@@ -492,6 +562,36 @@ function stripHtml(html) {
 
 // ---------------------------------------------------------------------------
 
+const INDEXNOW_KEY = 'b7c2fc9bd2be2af4e0e8995bc770a004';
+
+/**
+ * Tells Bing, Yandex, Seznam and Naver (via IndexNow) that these URLs changed,
+ * so new kittens and pages are crawled within minutes instead of days.
+ * Runs only on Vercel production builds; failures never break the build.
+ */
+async function pingIndexNow(urls) {
+  if (process.env.VERCEL_ENV !== 'production') {
+    console.log('[prerender] IndexNow skipped (not a Vercel production build).');
+    return;
+  }
+  try {
+    const res = await fetch('https://api.indexnow.org/indexnow', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json; charset=utf-8' },
+      body: JSON.stringify({
+        host: 'royalmainecoonkiten.com',
+        key: INDEXNOW_KEY,
+        keyLocation: `${SITE_URL}/${INDEXNOW_KEY}.txt`,
+        urlList: urls,
+      }),
+      signal: AbortSignal.timeout(15000),
+    });
+    console.log(`[prerender] IndexNow: submitted ${urls.length} URLs (HTTP ${res.status}).`);
+  } catch (err) {
+    console.warn('[prerender] IndexNow ping failed (non-fatal):', err.message);
+  }
+}
+
 async function run() {
   const env = loadEnv();
   const buildDir = path.resolve(projectRoot, 'dist');
@@ -506,7 +606,12 @@ async function run() {
 
   const catsList = await getCats(env);
   const faqsMap = parseCatFaqs();
-  const blogPosts = parseBlogPosts();
+  const builtInPosts = parseBlogPosts();
+  const dbPosts = await getDbPosts(env);
+  const dbSlugs = new Set(dbPosts.map((p) => p.slug));
+  const blogPosts = [...dbPosts, ...builtInPosts.filter((p) => !dbSlugs.has(p.slug))].sort((a, b) =>
+    String(b.date).localeCompare(String(a.date)),
+  );
   const siteFaqs = loadSiteFaqs();
   const today = new Date().toISOString().slice(0, 10);
 
@@ -539,7 +644,9 @@ async function run() {
       imageUrl: defaultImage,
       lastmod: today,
       jsonLd: [businessSchema, websiteSchema, webPage('WebPage', business.name, homeDesc, `${siteUrl}/`), faqPageSchema(siteFaqs)],
+      images: [{ loc: business.image, title: 'Maine Coon kitten for sale in Evansville, IN' }],
       body: `<h1>Maine Coon Kittens for Sale in Evansville, IN</h1>
+${imgTag(business.image, 'Fluffy white Maine Coon kitten for sale from our Evansville, IN cattery')}
 <p>${esc(business.summary)}</p>
 <h2>Quick facts</h2>
 ${factsTable([
@@ -785,7 +892,7 @@ ${faqHtml(loc.faqs, `Maine Coon kittens in ${loc.place}: FAQs`)}
       title: post.title,
       description: post.excerpt,
       robots: 'index,follow',
-      imageUrl: post.image,
+      imageUrl: post.image || defaultImage,
       lastmod: post.date,
       ogType: 'article',
       jsonLd: [
@@ -803,11 +910,13 @@ ${faqHtml(loc.faqs, `Maine Coon kittens in ${loc.place}: FAQs`)}
           isPartOf: { '@id': `${siteUrl}/blog#blog` },
           about: { '@type': 'Thing', name: 'Maine Coon cat' },
           datePublished: post.date,
-          dateModified: post.date,
+          dateModified: post.modified || post.date,
         },
         breadcrumb([home, ['Blog', `${siteUrl}/blog`], [post.title, url]]),
       ],
+      images: post.image ? [{ loc: post.image, title: post.imageAlt || post.title }] : [],
       body: `<article><h1>${esc(post.title)}</h1>
+${post.image ? imgTag(post.image, post.imageAlt || post.title) : ''}
 <p>By ${esc(post.author)} · Published <time datetime="${esc(post.date)}">${esc(post.date)}</time></p>
 <p><strong>${esc(post.excerpt)}</strong></p>
 ${post.content}
@@ -818,8 +927,9 @@ ${post.content}
   for (const cat of catsList) {
     const url = `${siteUrl}/cats/${cat.slug}`;
     const color = shortColor(cat.color);
-    const title = `${cat.name} — ${color} Maine Coon Kitten`; // fitted when written
-    const description = cat.short_description || `Meet ${cat.name}, a healthy, vet-checked ${color} Maine Coon kitten available from ${business.name} in Evansville, IN.`;
+    const title = catSeoTitle(cat.name, cat.color, cat.age_group);
+    const description = catSeoDescription(cat);
+    const summary = cat.short_description || description;
     const imageUrl = cat.images[0] || defaultImage;
     const availability =
       cat.status === 'Adopted'
@@ -871,8 +981,10 @@ ${post.content}
       lastmod: (cat.created_at || '').slice(0, 10) || today,
       ogType: 'product',
       jsonLd,
-      body: `<h1>${esc(cat.name)} — ${esc(color)} Maine Coon Kitten</h1>
-<p>${esc(description)}</p>
+      images: cat.images.map((src, i) => ({ loc: src, title: catImageAlt(cat.name, cat.color, i) })),
+      body: `<h1>${esc(cat.name)} — ${esc(color)} Maine Coon Kitten for Sale in Evansville, IN</h1>
+${cat.images.slice(0, 3).map((src, i) => imgTag(src, catImageAlt(cat.name, cat.color, i))).join('\n')}
+<p>${esc(summary)}</p>
 ${factsTable(catFacts(cat))}
 ${cat.story ? `<h2>About ${esc(cat.name)}</h2><p>${esc(cat.story)}</p>` : ''}
 ${faqHtml(faqs, `Questions about ${cat.name}`)}
@@ -895,6 +1007,7 @@ ${faqHtml(faqs, `Questions about ${cat.name}`)}
     let seoContent = `
     <!-- SEO_TAGS_START -->
     <title>${escapedTitle}</title>
+    <meta name="title" content="${escapedTitle}" />
     <meta name="description" content="${escapedDesc}" />
     <meta name="keywords" content="${siteKeywords}" />
     <meta name="robots" content="${r.robots}${r.robots.startsWith('index') ? ',max-snippet:-1,max-image-preview:large' : ''}" />
@@ -946,7 +1059,7 @@ ${faqHtml(faqs, `Questions about ${cat.name}`)}
   // -------------------------------------------------------------------------
   console.log('[prerender] Generating dynamic sitemap.xml...');
   let sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n';
-  sitemap += '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n';
+  sitemap += '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n';
 
   for (const r of routes) {
     if (r.robots && r.robots.includes('noindex')) continue;
@@ -964,7 +1077,12 @@ ${faqHtml(faqs, `Questions about ${cat.name}`)}
     else if (r.path === 'about' || r.path === 'contact') { priority = '0.7'; }
 
     const lastmod = r.lastmod ? `<lastmod>${r.lastmod}</lastmod>` : '';
-    sitemap += `  <url><loc>${canonicalUrl}</loc>${lastmod}<changefreq>${changefreq}</changefreq><priority>${priority}</priority></url>\n`;
+    const imgs = (r.images || [])
+      .filter((im) => im.loc && /^https?:\/\//.test(im.loc))
+      .slice(0, 10)
+      .map((im) => `<image:image><image:loc>${esc(im.loc)}</image:loc><image:title>${esc(im.title)}</image:title></image:image>`)
+      .join('');
+    sitemap += `  <url><loc>${canonicalUrl}</loc>${lastmod}<changefreq>${changefreq}</changefreq><priority>${priority}</priority>${imgs}</url>\n`;
   }
   sitemap += '</urlset>\n';
 
@@ -1072,6 +1190,8 @@ ${blogPosts.map((p) => `### ${p.title}\nURL: ${siteUrl}/blog/${p.slug}\nPublishe
     fs.writeFileSync(path.resolve(dir, 'llms.txt'), llms);
     fs.writeFileSync(path.resolve(dir, 'llms-full.txt'), llmsFull);
   }
+
+  await pingIndexNow(routes.filter((r) => !r.robots.includes('noindex')).map((r) => `${siteUrl}/${r.path}`));
 
   console.log(`[prerender] Pre-rendering complete! Generated sitemap, llms.txt and ${routes.length} pages.`);
 }

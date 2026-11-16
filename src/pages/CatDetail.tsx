@@ -17,7 +17,7 @@ import PurchasePanel from '@/components/PurchasePanel';
 import Seo from '@/components/Seo';
 import { useCat } from '@/hooks/useCats';
 import { site, BUSINESS_ID } from '@/data/site';
-import { shortColor } from '@/lib/seoText';
+import { catSeoTitle, catSeoDescription, catImageAlt } from '@/lib/seoText';
 import { catFaqs } from '@/data/catFaqs';
 import { getOptimizedImageUrl } from '@/lib/image-utils';
 
@@ -170,8 +170,8 @@ export default function CatDetail() {
   return (
     <div className="container-page py-10 md:py-14">
       <Seo
-        title={`${cat.name} — ${shortColor(cat.color)} Maine Coon Kitten`}
-        description={cat.shortDescription || `Meet ${cat.name}, a ${cat.color} Maine Coon kitten raised at 219 S Grand Ave, Evansville, IN 47713. Available for in-person cattery pickup and safe delivery.`}
+        title={catSeoTitle(cat.name, cat.color, cat.ageGroup)}
+        description={catSeoDescription({ name: cat.name, color: cat.color, ageLabel: cat.ageLabel, ageGroup: cat.ageGroup, gender: cat.gender, price: cat.adoptionFee, status: cat.status })}
         image={cat.images[0]}
         jsonLd={jsonLdData}
       />
@@ -193,7 +193,7 @@ export default function CatDetail() {
           >
             <img
               src={getOptimizedImageUrl(cat.images[active], 800, 80)}
-              alt={`${cat.name}, a ${cat.color} Maine Coon`}
+              alt={catImageAlt(cat.name, cat.color)}
               className="aspect-[4/3] w-full object-cover"
             />
           </motion.div>
@@ -209,7 +209,7 @@ export default function CatDetail() {
                   }`}
                   aria-label={`View photo ${i + 1}`}
                 >
-                  <img src={getOptimizedImageUrl(src, 150, 60)} alt={`${cat.name} photo thumbnail ${i + 1}`} className="h-20 w-24 object-cover" />
+                  <img src={getOptimizedImageUrl(src, 150, 60)} alt={catImageAlt(cat.name, cat.color, i)} className="h-20 w-24 object-cover" />
                 </button>
               ))}
             </div>

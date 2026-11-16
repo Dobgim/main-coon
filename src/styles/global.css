@@ -42,6 +42,41 @@
     @apply mx-auto w-full max-w-7xl px-5 sm:px-6 lg:px-8;
   }
 
+  /* Article body for blog posts (built-in and written in the admin dashboard). */
+  .prose {
+    @apply max-w-3xl text-[1.0625rem] leading-relaxed text-ink/90;
+  }
+  .prose > * + * {
+    @apply mt-5;
+  }
+  .prose h2 {
+    @apply mt-10 text-2xl font-extrabold text-forest-800 sm:text-3xl;
+  }
+  .prose h3 {
+    @apply mt-8 text-xl font-extrabold text-forest-800;
+  }
+  .prose ul {
+    @apply list-disc space-y-2 pl-6;
+  }
+  .prose ol {
+    @apply list-decimal space-y-2 pl-6;
+  }
+  .prose li::marker {
+    @apply text-ember-600;
+  }
+  .prose a {
+    @apply font-semibold text-forest underline decoration-ember/50 underline-offset-2 hover:text-ember-600;
+  }
+  .prose strong {
+    @apply font-bold text-forest-800;
+  }
+  .prose blockquote {
+    @apply border-l-4 border-ember-200 bg-sand/40 py-2 pl-5 pr-3 italic;
+  }
+  .prose img {
+    @apply w-full rounded-2xl shadow-soft;
+  }
+
   .btn {
     @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold
       transition-all duration-200 min-h-[44px] focus-visible:outline-none;
