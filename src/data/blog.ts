@@ -232,30 +232,56 @@ export const blogPosts: BlogPost[] = [
   {
     id: '8',
     slug: 'are-maine-coons-hypoallergenic',
-    title: 'Are Maine Coons Hypoallergenic? Allergy Facts for Owners',
+    title: 'Are Maine Coons Hypoallergenic? Shedding & Allergy Guide',
     date: '2026-11-10',
     author: 'Royal Maine Coon Kittens',
-    excerpt: 'No, Maine Coons are not hypoallergenic. No cat breed is. Here is why, and practical steps that help some people with mild cat allergies live with one.',
+    excerpt: 'No, Maine Coons are not hypoallergenic, and no cat breed is. Learn why, how much they shed, and what helps people with mild cat allergies.',
     content: `
       <h2>The short answer</h2>
-      <p><strong>No.</strong> Maine Coons are not hypoallergenic, and no cat breed is completely allergen-free. Most cat allergies are triggered by a protein called Fel d 1, found in cat saliva and skin, which all cats produce. A long-haired cat like the Maine Coon can spread more of it around the home when it sheds.</p>
+      <p><strong>No, Maine Coons are not hypoallergenic.</strong> No cat breed is completely allergen-free. Cat allergies are mainly caused by a protein called Fel d 1, and every cat makes it, including Maine Coons. Because Maine Coons are large and long-haired, they can spread a fair amount of it around a home when they shed.</p>
+      <p>That does not automatically rule a Maine Coon out. Some people with <em>mild</em> allergies live comfortably with one, with the right routine. Below is what causes the reaction, how Maine Coons compare with other breeds, and what actually helps.</p>
 
-      <h3>Before you commit</h3>
+      <h2>What causes cat allergies?</h2>
+      <p>It is not the fur itself. Cats produce Fel d 1 mainly in their skin and saliva. When a cat grooms, the protein dries on its coat and flakes off as dander, which floats in the air and settles on furniture, carpets and clothing. People who are allergic react to that protein, not to the length of the hair.</p>
       <ul>
-        <li>Spend time with Maine Coons before you buy. Ask to visit and handle the kittens and adults.</li>
-        <li>Talk to an allergist, especially if anyone in the home has asthma.</li>
+        <li><strong>All cats produce Fel d 1.</strong> Levels vary from cat to cat, even within a breed.</li>
+        <li><strong>Unneutered males usually produce the most.</strong> Neutered males and females generally produce less.</li>
+        <li><strong>Long coats spread more dander.</strong> A Maine Coon's thick double coat sheds more hair, and each hair carries allergen.</li>
       </ul>
 
-      <h3>Steps that can help with mild allergies</h3>
+      <h2>Do Maine Coons shed a lot?</h2>
+      <p>Yes, moderately to heavily. A Maine Coon has a dense, water-resistant double coat that is shorter on the shoulders and longer on the belly and back legs. Shedding increases in spring and fall. Regular brushing removes loose hair before it ends up on your sofa; see our <a href="/blog/maine-coon-grooming-tips">Maine Coon grooming guide</a>.</p>
+
+      <h2>Maine Coons compared with "hypoallergenic" breeds</h2>
+      <p>You will see Siberian, Balinese, Devon Rex, Cornish Rex and Sphynx cats described as hypoallergenic. In reality:</p>
       <ul>
-        <li>Brush your cat regularly, ideally done by someone without allergies. See our <a href="/blog/maine-coon-grooming-tips">grooming guide</a>.</li>
-        <li>Run a HEPA air purifier and vacuum with a HEPA filter.</li>
-        <li>Keep the cat out of the bedroom and wash bedding often.</li>
-        <li>Wash your hands after handling the cat.</li>
+        <li><strong>Siberian and Balinese</strong> are often reported to produce less Fel d 1, but this varies widely between individual cats.</li>
+        <li><strong>Rex breeds and the hairless Sphynx</strong> shed less hair, but still produce Fel d 1 in their skin and saliva.</li>
+        <li><strong>Maine Coons</strong> produce typical amounts and shed more, so they are not the first choice for allergy sufferers.</li>
+      </ul>
+      <p>The only reliable test is spending time with the specific cat you are considering.</p>
+
+      <h2>Can you live with a Maine Coon if you have allergies?</h2>
+      <p>If your allergy is mild, possibly. If you have a severe allergy or asthma triggered by cats, a Maine Coon is not a safe choice. Before you commit:</p>
+      <ol>
+        <li><strong>Visit and handle Maine Coons</strong> for an hour or more, ideally more than once. You are welcome to visit our Evansville, IN cattery by appointment.</li>
+        <li><strong>Talk to an allergist,</strong> who can test your reaction and discuss treatment options such as medication or allergy shots.</li>
+        <li><strong>Consider an adult cat</strong> whose temperament and your reaction to it are already known.</li>
+      </ol>
+
+      <h2>Tips that reduce allergens at home</h2>
+      <ul>
+        <li><strong>Brush often,</strong> two to three times a week and daily in shedding season, ideally done by someone without allergies, outdoors or in one room.</li>
+        <li><strong>Run a HEPA air purifier</strong> in the main living area and vacuum with a HEPA-filter vacuum.</li>
+        <li><strong>Keep the cat out of the bedroom</strong> and wash bedding weekly in hot water.</li>
+        <li><strong>Choose hard floors and washable covers</strong> where you can; carpets and fabric hold dander.</li>
+        <li><strong>Wash your hands</strong> after handling the cat and before touching your face.</li>
+        <li><strong>Ask your vet about allergen-reducing cat foods,</strong> which are designed to neutralize some of the Fel d 1 in a cat's saliva.</li>
+        <li><strong>Spay or neuter</strong> your cat, which tends to lower allergen production.</li>
       </ul>
 
-      <h3>The bottom line</h3>
-      <p>If you have a severe cat allergy, a Maine Coon is not a safe choice. If your allergy is mild, a visit to our Evansville, IN cattery is the best way to find out how you react before you <a href="/cats">reserve a kitten</a>.</p>
+      <h2>The bottom line</h2>
+      <p>Maine Coons are wonderful family cats, but they are not hypoallergenic. If your allergy is mild, a visit to our cattery at 219 S Grand Ave, Evansville, IN is the best way to find out how you react before you <a href="/cats">reserve a Maine Coon kitten</a>. Have questions? <a href="/contact">Contact us</a> and we will answer honestly.</p>
     `,
     image: 'https://images.unsplash.com/photo-1543852786-1cf6624b9987?auto=format&fit=crop&w=1400&q=70',
     published: true,

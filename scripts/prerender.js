@@ -469,6 +469,14 @@ function imgTag(src, alt) {
   return `<img src="${esc(src)}" alt="${esc(alt)}" loading="lazy" style="max-width:100%;height:auto;border-radius:12px" />`;
 }
 
+function loadBlogFaqs() {
+  try {
+    return JSON.parse(fs.readFileSync(path.resolve(projectRoot, 'src/data/blogFaqs.json'), 'utf8'));
+  } catch {
+    return {};
+  }
+}
+
 function loadLocations() {
   try {
     return JSON.parse(fs.readFileSync(path.resolve(projectRoot, 'src/data/locations.json'), 'utf8'));
@@ -626,6 +634,7 @@ async function run() {
 
   const meta = loadPageMeta();
   const locations = loadLocations();
+  const blogFaqs = loadBlogFaqs();
   const homeDesc = meta.home.description;
   const aboutDesc = meta.about.description;
   const catsDesc = meta.cats.description;
@@ -671,6 +680,7 @@ ${catListHtml(activeCats.slice(0, 12))}
 <ol><li>Choose a kitten on the <a href="/cats">Available Kittens</a> page.</li><li>Place a deposit to reserve it; the deposit is deducted from the final price.</li><li>The kitten completes its vet exam, vaccinations, deworming and microchipping.</li><li>Collect your kitten in Evansville or receive it by courier or flight nanny.</li></ol>
 <h2>Areas served</h2>
 <p>${business.serviceAreas.map(esc).join(', ')}.</p>
+<p>See <a href="/maine-coon-kittens/indiana">Maine Coon kittens for sale in Indiana</a>, <a href="/maine-coon-kittens/kentucky">Maine Coon kittens and cats for sale in Kentucky</a>, and <a href="/maine-coon-kittens">all areas we serve</a>.</p>
 ${faqHtml(siteFaqs, 'Maine Coon kitten FAQs')}`,
     },
     {
@@ -876,6 +886,7 @@ ${factsTable([
 <h2>How far is the cattery from ${esc(loc.place)}?</h2><p>${esc(loc.distance)}</p>
 <h2>Pickup and delivery for ${esc(loc.place)}</h2><p>${esc(loc.getting)}</p>
 <h2>Good to know</h2><p>${esc(loc.local)}</p>
+${(loc.sections || []).map((sec) => `<h2>${esc(sec.heading)}</h2>${(sec.paragraphs || []).map((p) => `<p>${esc(p)}</p>`).join('')}${sec.bullets ? `<ul>${sec.bullets.map((b) => `<li>${esc(b)}</li>`).join('')}</ul>` : ''}${sec.links ? `<p>${sec.links.map((l) => `<a href="${esc(l.to)}">${esc(l.label)}</a>`).join(' · ')}</p>` : ''}`).join('\n')}
 <h2>Every kitten comes with</h2>
 <ul>${business.included.map((i) => `<li>${esc(i)}</li>`).join('')}</ul>
 <h2>Kittens available now</h2>
@@ -913,6 +924,7 @@ ${faqHtml(loc.faqs, `Maine Coon kittens in ${loc.place}: FAQs`)}
           dateModified: post.modified || post.date,
         },
         breadcrumb([home, ['Blog', `${siteUrl}/blog`], [post.title, url]]),
+        ...((blogFaqs[post.slug] || []).length ? [faqPageSchema(blogFaqs[post.slug])] : []),
       ],
       images: post.image ? [{ loc: post.image, title: post.imageAlt || post.title }] : [],
       body: `<article><h1>${esc(post.title)}</h1>
@@ -920,6 +932,8 @@ ${post.image ? imgTag(post.image, post.imageAlt || post.title) : ''}
 <p>By ${esc(post.author)} · Published <time datetime="${esc(post.date)}">${esc(post.date)}</time></p>
 <p><strong>${esc(post.excerpt)}</strong></p>
 ${post.content}
+${faqHtml(blogFaqs[post.slug] || [])}
+<p>Looking for a Maine Coon kitten? <a href="/cats">Kittens for sale now</a> · <a href="/maine-coon-kittens/indiana">Maine Coon kittens for sale in Indiana</a> · <a href="/maine-coon-kittens/kentucky">Kentucky</a></p>
 </article>`,
     });
   }
@@ -1183,7 +1197,7 @@ ${locations.map((l) => `### ${l.h1}\nURL: ${siteUrl}/maine-coon-kittens/${l.slug
 ${activeCats.map(kittenBlock).join('\n\n') || 'No kittens are listed right now.'}
 
 ## Guides
-${blogPosts.map((p) => `### ${p.title}\nURL: ${siteUrl}/blog/${p.slug}\nPublished: ${p.date}\n\n${stripHtml(p.content || p.excerpt)}`).join('\n\n')}
+${blogPosts.map((p) => `### ${p.title}\nURL: ${siteUrl}/blog/${p.slug}\nPublished: ${p.date}\n\n${stripHtml(p.content || p.excerpt)}${(blogFaqs[p.slug] || []).length ? `\n\nFAQ:\n${blogFaqs[p.slug].map((f) => `- ${f.question} ${f.answer}`).join('\n')}` : ''}`).join('\n\n')}
 `;
 
   for (const dir of [buildDir, path.resolve(projectRoot, 'public')]) {

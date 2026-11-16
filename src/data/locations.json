@@ -12,9 +12,18 @@
     "getting": "Book a visit by phone or through the contact page, Monday to Saturday between 9:00 AM and 6:00 PM. Bring a secure carrier on pickup day; we send you home with a starter pack of the food your kitten is used to and its veterinary records.",
     "local": "Evansville families can set up their kitten's first wellness exam with their own veterinarian within 72 hours of pickup, which is a condition of our written health guarantee. Because we are local, you can also call us any time after pickup for advice on diet, grooming or behavior.",
     "faqs": [
-      { "question": "Is there a Maine Coon breeder in Evansville, Indiana?", "answer": "Yes. Royal Maine Coon Kittens is a home cattery at 219 S Grand Ave, Evansville, IN 47713 that has raised Maine Coon kittens since 2010. Visits are by appointment Monday to Saturday." },
-      { "question": "Can I visit the kittens before I reserve one?", "answer": "Yes. Evansville buyers are welcome to visit by appointment to meet the kittens and see how they are raised. Call (317) 225-7139 to book a time." },
-      { "question": "Which Evansville zip codes do you serve?", "answer": "All of them, including 47708, 47710, 47711, 47712, 47713, 47714, 47715 and 47720. Local buyers usually collect in person at the cattery." }
+      {
+        "question": "Is there a Maine Coon breeder in Evansville, Indiana?",
+        "answer": "Yes. Royal Maine Coon Kittens is a home cattery at 219 S Grand Ave, Evansville, IN 47713 that has raised Maine Coon kittens since 2010. Visits are by appointment Monday to Saturday."
+      },
+      {
+        "question": "Can I visit the kittens before I reserve one?",
+        "answer": "Yes. Evansville buyers are welcome to visit by appointment to meet the kittens and see how they are raised. Call (317) 225-7139 to book a time."
+      },
+      {
+        "question": "Which Evansville zip codes do you serve?",
+        "answer": "All of them, including 47708, 47710, 47711, 47712, 47713, 47714, 47715 and 47720. Local buyers usually collect in person at the cattery."
+      }
     ]
   },
   {
@@ -30,45 +39,72 @@
     "getting": "Arrange a visit by appointment, then collect your kitten at the cattery. If you cannot travel, local door-to-door delivery to Newburgh can be arranged at an extra charge.",
     "local": "Because Newburgh is so close, it is easy to bring the whole family to meet your kitten before reserving it, which helps us match the right temperament to your home, especially if you have young children or other pets.",
     "faqs": [
-      { "question": "How far is your cattery from Newburgh, Indiana?", "answer": "The cattery is at 219 S Grand Ave in Evansville, roughly 20 to 25 minutes from Newburgh by car." },
-      { "question": "Do you deliver Maine Coon kittens to Newburgh?", "answer": "Most Newburgh buyers collect in person, but local delivery to your door can be arranged for an extra charge." },
-      { "question": "Do you serve Boonville and the rest of Warrick County?", "answer": "Yes. Families from Boonville, Chandler and across Warrick County collect from our Evansville cattery or arrange local delivery." }
+      {
+        "question": "How far is your cattery from Newburgh, Indiana?",
+        "answer": "The cattery is at 219 S Grand Ave in Evansville, roughly 20 to 25 minutes from Newburgh by car."
+      },
+      {
+        "question": "Do you deliver Maine Coon kittens to Newburgh?",
+        "answer": "Most Newburgh buyers collect in person, but local delivery to your door can be arranged for an extra charge."
+      },
+      {
+        "question": "Do you serve Boonville and the rest of Warrick County?",
+        "answer": "Yes. Families from Boonville, Chandler and across Warrick County collect from our Evansville cattery or arrange local delivery."
+      }
     ]
   },
   {
-    "slug": "henderson-ky",
-    "place": "Henderson, KY",
+    "slug": "jasper-in",
+    "place": "Jasper, IN",
     "type": "City",
-    "state": "Kentucky",
-    "title": "Maine Coon Kittens near Henderson, KY",
-    "description": "Henderson, KY families: purebred Maine Coon kittens about 15 minutes away in Evansville, IN. Visit in person, health-tested parents, written guarantee.",
-    "h1": "Maine Coon Kittens near Henderson, Kentucky",
-    "intro": "Henderson is just across the Ohio River from our Evansville cattery, which makes us one of the closest Maine Coon breeders to Henderson County, Kentucky. Many of our Kentucky families come from Henderson.",
-    "distance": "About 15 to 20 minutes by car over the US-41 bridge to 219 S Grand Ave, Evansville, IN.",
-    "getting": "Visit by appointment and collect your kitten in person, or arrange local delivery to your home in Henderson at an extra charge.",
-    "local": "Crossing the state line does not change anything about the purchase: your kitten comes with its veterinary records, microchip, the parents' DNA health results and our written health guarantee. Please book your kitten's first exam with your Henderson veterinarian within 72 hours of pickup.",
+    "state": "Indiana",
+    "title": "Maine Coon Kittens for Sale near Jasper, IN",
+    "description": "Maine Coon kittens for sale about an hour from Jasper, IN. Visit our Evansville cattery, meet your kitten, and take it home. Health-tested parents.",
+    "h1": "Maine Coon Kittens for Sale near Jasper, Indiana",
+    "intro": "Jasper and Dubois County families are an easy drive from our Evansville cattery, so most visit, meet their kitten and collect it in person.",
+    "distance": "About 1 hour by car from Jasper to Evansville.",
+    "getting": "Book a visit by appointment and collect your kitten at the cattery, or arrange delivery to Jasper at an extra charge.",
+    "local": "Bringing the family to meet the kittens first helps us match the right temperament to your home, especially with young children or other pets.",
     "faqs": [
-      { "question": "Is there a Maine Coon breeder near Henderson, Kentucky?", "answer": "Yes. Royal Maine Coon Kittens is about 15 to 20 minutes from Henderson, at 219 S Grand Ave, Evansville, IN 47713." },
-      { "question": "Can I buy a kitten in Indiana and bring it home to Kentucky?", "answer": "Yes. You collect your kitten with its health records and microchip details, and drive it home the same day." },
-      { "question": "Do you deliver to Henderson County?", "answer": "Yes. Local delivery to Henderson and Henderson County can be arranged for an extra charge if you cannot collect in person." }
+      {
+        "question": "Is there a Maine Coon breeder near Jasper, Indiana?",
+        "answer": "Yes. Royal Maine Coon Kittens is about an hour from Jasper, at 219 S Grand Ave, Evansville, IN 47713."
+      },
+      {
+        "question": "Can I visit before reserving a kitten?",
+        "answer": "Yes. Visits are by appointment Monday to Saturday between 9:00 AM and 6:00 PM."
+      },
+      {
+        "question": "Do you deliver to Dubois County?",
+        "answer": "Yes. Delivery to Jasper and Dubois County can be arranged for an extra charge."
+      }
     ]
   },
   {
-    "slug": "owensboro-ky",
-    "place": "Owensboro, KY",
+    "slug": "bloomington-in",
+    "place": "Bloomington, IN",
     "type": "City",
-    "state": "Kentucky",
-    "title": "Maine Coon Kittens near Owensboro, KY",
-    "description": "Owensboro, KY: Maine Coon kittens from a health-testing home cattery under an hour away in Evansville, IN. Visit, collect or get local delivery.",
-    "h1": "Maine Coon Kittens near Owensboro, Kentucky",
-    "intro": "Families in Owensboro and Daviess County regularly bring home kittens from our Evansville cattery. It is an easy drive for a visit, and we also offer delivery to Owensboro if collecting is not practical.",
-    "distance": "About 45 minutes to an hour by car from Owensboro to 219 S Grand Ave, Evansville, IN.",
-    "getting": "Book a visit and collect your kitten in person, or choose door-to-door delivery to Owensboro, which is quoted separately.",
-    "local": "If you are deciding between kittens, a video call is a good first step before you make the drive. We are happy to show you the kitten, its parents' health results and how it behaves with people.",
+    "state": "Indiana",
+    "title": "Maine Coon Kittens for Sale near Bloomington, IN",
+    "description": "Maine Coon kittens for sale near Bloomington, IN, about 2 hours away in Evansville. Health-tested parents, written guarantee, pickup or delivery.",
+    "h1": "Maine Coon Kittens for Sale near Bloomington, Indiana",
+    "intro": "Bloomington and Monroe County buyers can reserve a Maine Coon kitten from our Evansville cattery and either drive down to collect it or have it delivered.",
+    "distance": "About 2 to 2.5 hours by car from Bloomington to Evansville.",
+    "getting": "Meet your kitten on a video call, reserve with a deposit, then collect in Evansville or choose door-to-door delivery to Bloomington, priced separately.",
+    "local": "Plan your kitten’s first exam with your Bloomington veterinarian within 72 hours of arrival; this is part of our written health guarantee.",
     "faqs": [
-      { "question": "How far is your cattery from Owensboro?", "answer": "About 45 minutes to an hour by car. The cattery is at 219 S Grand Ave, Evansville, IN 47713." },
-      { "question": "Will you deliver a Maine Coon kitten to Owensboro?", "answer": "Yes. Door-to-door delivery to Owensboro and Daviess County is available and priced separately from the kitten." },
-      { "question": "Can I see the kitten on video before I drive over?", "answer": "Yes. Ask for a video call and we will show you the kitten and answer your questions before you visit." }
+      {
+        "question": "Can I get a Maine Coon kitten in Bloomington, Indiana?",
+        "answer": "Yes. Royal Maine Coon Kittens in Evansville is about 2 hours from Bloomington and offers pickup or delivery."
+      },
+      {
+        "question": "Do you deliver to Monroe County?",
+        "answer": "Yes. Door-to-door delivery to Bloomington and Monroe County is available and priced by distance."
+      },
+      {
+        "question": "What comes with the kitten?",
+        "answer": "Veterinary records, vaccinations, a microchip, the parents’ DNA health results and a written health guarantee."
+      }
     ]
   },
   {
@@ -84,9 +120,126 @@
     "getting": "Start with a video call to meet your kitten. Then either make the drive to collect in person, which many families turn into a day trip, or choose door-to-door delivery by a pet courier, priced separately.",
     "local": "Because of the distance, we share regular photo and video updates from reservation to pickup so you can watch your kitten grow. Plan your kitten's first exam with your Indianapolis veterinarian within 72 hours of arrival.",
     "faqs": [
-      { "question": "Do you sell Maine Coon kittens to buyers in Indianapolis?", "answer": "Yes. Indianapolis families can collect in Evansville, about a 3-hour drive, or have their kitten delivered by pet courier." },
-      { "question": "How do I meet a kitten if I live in Indianapolis?", "answer": "We start with a video call so you can see the kitten and ask questions, then send photo and video updates until pickup or delivery." },
-      { "question": "Do you deliver to Carmel, Fishers and the rest of central Indiana?", "answer": "Yes. Courier delivery is available anywhere in central Indiana, priced by distance." }
+      {
+        "question": "Do you sell Maine Coon kittens to buyers in Indianapolis?",
+        "answer": "Yes. Indianapolis families can collect in Evansville, about a 3-hour drive, or have their kitten delivered by pet courier."
+      },
+      {
+        "question": "How do I meet a kitten if I live in Indianapolis?",
+        "answer": "We start with a video call so you can see the kitten and ask questions, then send photo and video updates until pickup or delivery."
+      },
+      {
+        "question": "Do you deliver to Carmel, Fishers and the rest of central Indiana?",
+        "answer": "Yes. Courier delivery is available anywhere in central Indiana, priced by distance."
+      }
+    ]
+  },
+  {
+    "slug": "fort-wayne-in",
+    "place": "Fort Wayne, IN",
+    "type": "City",
+    "state": "Indiana",
+    "title": "Maine Coon Kittens for Sale near Fort Wayne, IN",
+    "description": "Maine Coon kittens for sale for Fort Wayne, IN families from an Indiana breeder. Video calls, health-tested parents, delivery to Fort Wayne.",
+    "h1": "Maine Coon Kittens for Sale near Fort Wayne, Indiana",
+    "intro": "Fort Wayne families looking for Maine Coon kittens for sale can reserve a kitten from our Indiana cattery in Evansville and have it delivered to northeast Indiana, or make the drive to meet us in person.",
+    "distance": "About 4 to 4.5 hours by car from Fort Wayne to Evansville, so most Fort Wayne families choose delivery.",
+    "getting": "Meet your kitten on a video call, reserve with a deposit, then choose door-to-door delivery to Fort Wayne, priced separately, or collect in Evansville.",
+    "local": "We send photo and video updates from reservation to delivery. Please book your kitten’s first exam with your Fort Wayne veterinarian within 72 hours of arrival.",
+    "faqs": [
+      {
+        "question": "Are there Maine Coon kittens for sale near Fort Wayne, Indiana?",
+        "answer": "Yes. Royal Maine Coon Kittens, an Indiana breeder in Evansville, delivers Maine Coon kittens to Fort Wayne and northeast Indiana."
+      },
+      {
+        "question": "How do I meet a kitten from Fort Wayne?",
+        "answer": "Start with a video call, then we send regular photo and video updates until delivery. You are also welcome to visit in Evansville by appointment."
+      },
+      {
+        "question": "How much does delivery to Fort Wayne cost?",
+        "answer": "Delivery is priced by distance and quoted when you reserve. Call (317) 225-7139 for a quote."
+      }
+    ]
+  },
+  {
+    "slug": "henderson-ky",
+    "place": "Henderson, KY",
+    "type": "City",
+    "state": "Kentucky",
+    "title": "Maine Coon Kittens near Henderson, KY",
+    "description": "Henderson, KY families: purebred Maine Coon kittens about 15 minutes away in Evansville, IN. Visit in person, health-tested parents, written guarantee.",
+    "h1": "Maine Coon Kittens near Henderson, Kentucky",
+    "intro": "Henderson is just across the Ohio River from our Evansville cattery, which makes us one of the closest Maine Coon breeders to Henderson County, Kentucky. Many of our Kentucky families come from Henderson.",
+    "distance": "About 15 to 20 minutes by car over the US-41 bridge to 219 S Grand Ave, Evansville, IN.",
+    "getting": "Visit by appointment and collect your kitten in person, or arrange local delivery to your home in Henderson at an extra charge.",
+    "local": "Crossing the state line does not change anything about the purchase: your kitten comes with its veterinary records, microchip, the parents' DNA health results and our written health guarantee. Please book your kitten's first exam with your Henderson veterinarian within 72 hours of pickup.",
+    "faqs": [
+      {
+        "question": "Is there a Maine Coon breeder near Henderson, Kentucky?",
+        "answer": "Yes. Royal Maine Coon Kittens is about 15 to 20 minutes from Henderson, at 219 S Grand Ave, Evansville, IN 47713."
+      },
+      {
+        "question": "Can I buy a kitten in Indiana and bring it home to Kentucky?",
+        "answer": "Yes. You collect your kitten with its health records and microchip details, and drive it home the same day."
+      },
+      {
+        "question": "Do you deliver to Henderson County?",
+        "answer": "Yes. Local delivery to Henderson and Henderson County can be arranged for an extra charge if you cannot collect in person."
+      }
+    ]
+  },
+  {
+    "slug": "owensboro-ky",
+    "place": "Owensboro, KY",
+    "type": "City",
+    "state": "Kentucky",
+    "title": "Maine Coon Kittens near Owensboro, KY",
+    "description": "Owensboro, KY: Maine Coon kittens from a health-testing home cattery under an hour away in Evansville, IN. Visit, collect or get local delivery.",
+    "h1": "Maine Coon Kittens near Owensboro, Kentucky",
+    "intro": "Families in Owensboro and Daviess County regularly bring home kittens from our Evansville cattery. It is an easy drive for a visit, and we also offer delivery to Owensboro if collecting is not practical.",
+    "distance": "About 45 minutes to an hour by car from Owensboro to 219 S Grand Ave, Evansville, IN.",
+    "getting": "Book a visit and collect your kitten in person, or choose door-to-door delivery to Owensboro, which is quoted separately.",
+    "local": "If you are deciding between kittens, a video call is a good first step before you make the drive. We are happy to show you the kitten, its parents' health results and how it behaves with people.",
+    "faqs": [
+      {
+        "question": "How far is your cattery from Owensboro?",
+        "answer": "About 45 minutes to an hour by car. The cattery is at 219 S Grand Ave, Evansville, IN 47713."
+      },
+      {
+        "question": "Will you deliver a Maine Coon kitten to Owensboro?",
+        "answer": "Yes. Door-to-door delivery to Owensboro and Daviess County is available and priced separately from the kitten."
+      },
+      {
+        "question": "Can I see the kitten on video before I drive over?",
+        "answer": "Yes. Ask for a video call and we will show you the kitten and answer your questions before you visit."
+      }
+    ]
+  },
+  {
+    "slug": "bowling-green-ky",
+    "place": "Bowling Green, KY",
+    "type": "City",
+    "state": "Kentucky",
+    "title": "Maine Coon Kittens for Sale near Bowling Green, KY",
+    "description": "Maine Coon kittens for sale for Bowling Green, KY families, about 2 hours away in Evansville, IN. Health-tested parents, pickup or delivery.",
+    "h1": "Maine Coon Kittens for Sale near Bowling Green, Kentucky",
+    "intro": "Bowling Green and Warren County buyers can reserve a Maine Coon kitten from our cattery just across the Indiana line and collect it in Evansville or have it delivered.",
+    "distance": "About 2 hours by car from Bowling Green to Evansville.",
+    "getting": "Meet your kitten on a video call, reserve with a deposit, then collect in person or choose door-to-door delivery to Bowling Green, priced separately.",
+    "local": "Your kitten comes with veterinary records, a microchip, the parents’ DNA results and our written health guarantee. Book a vet exam within 72 hours of arrival.",
+    "faqs": [
+      {
+        "question": "Are there Maine Coon kittens for sale near Bowling Green, KY?",
+        "answer": "Yes. Royal Maine Coon Kittens in Evansville, IN is about 2 hours from Bowling Green and delivers to Warren County."
+      },
+      {
+        "question": "Do you deliver Maine Coon kittens to Bowling Green?",
+        "answer": "Yes. Door-to-door delivery is available and priced by distance, or you can collect in Evansville."
+      },
+      {
+        "question": "Can I meet the kitten first?",
+        "answer": "Yes. Start with a video call, or visit by appointment in Evansville."
+      }
     ]
   },
   {
@@ -102,9 +255,45 @@
     "getting": "Meet your kitten on a video call, reserve with a deposit, then collect in person or choose courier delivery to Louisville, priced separately.",
     "local": "Every kitten travels with its veterinary records, microchip details, the parents' DNA results and our written health guarantee. Please have your Louisville veterinarian examine your kitten within 72 hours of arrival.",
     "faqs": [
-      { "question": "Can I get a Maine Coon kitten delivered to Louisville?", "answer": "Yes. Courier delivery to Louisville and the surrounding area is available and quoted separately, or you can collect in Evansville, about 2 hours away." },
-      { "question": "Is it worth driving from Louisville to collect a kitten?", "answer": "Many families do, because it lets them see the cattery and meet us in person. The drive is roughly 2 hours each way." },
-      { "question": "What paperwork comes with the kitten?", "answer": "Veterinary records, microchip details, the parents' DNA health results and a written health guarantee." }
+      {
+        "question": "Can I get a Maine Coon kitten delivered to Louisville?",
+        "answer": "Yes. Courier delivery to Louisville and the surrounding area is available and quoted separately, or you can collect in Evansville, about 2 hours away."
+      },
+      {
+        "question": "Is it worth driving from Louisville to collect a kitten?",
+        "answer": "Many families do, because it lets them see the cattery and meet us in person. The drive is roughly 2 hours each way."
+      },
+      {
+        "question": "What paperwork comes with the kitten?",
+        "answer": "Veterinary records, microchip details, the parents' DNA health results and a written health guarantee."
+      }
+    ]
+  },
+  {
+    "slug": "lexington-ky",
+    "place": "Lexington, KY",
+    "type": "City",
+    "state": "Kentucky",
+    "title": "Maine Coon Kittens for Sale near Lexington, KY",
+    "description": "Maine Coon kittens for sale for Lexington, KY families from a health-testing cattery in Evansville, IN. Video calls, pickup or delivery.",
+    "h1": "Maine Coon Kittens for Sale near Lexington, Kentucky",
+    "intro": "Lexington buyers can reserve a Maine Coon kitten from our Evansville cattery and have it delivered to central Kentucky, or drive over to meet us.",
+    "distance": "About 3 hours by car from Lexington to Evansville.",
+    "getting": "Meet your kitten on a video call, reserve with a deposit, then choose door-to-door delivery to Lexington, priced separately, or collect in Evansville.",
+    "local": "We send regular photo and video updates until delivery. Please have your Lexington veterinarian examine your kitten within 72 hours of arrival.",
+    "faqs": [
+      {
+        "question": "Can I get a Maine Coon kitten delivered to Lexington, KY?",
+        "answer": "Yes. Door-to-door delivery to Lexington and central Kentucky is available and priced by distance."
+      },
+      {
+        "question": "How far is the cattery from Lexington?",
+        "answer": "About 3 hours by car. The cattery is at 219 S Grand Ave, Evansville, IN 47713."
+      },
+      {
+        "question": "What health testing do the parents have?",
+        "answer": "Both parents are DNA tested clear for HCM, SMA and PKDef, and every kitten is vet-checked, vaccinated and microchipped."
+      }
     ]
   },
   {
@@ -112,17 +301,112 @@
     "place": "Indiana",
     "type": "State",
     "state": "Indiana",
-    "title": "Maine Coon Kittens for Sale in Indiana",
-    "description": "Indiana Maine Coon breeder in Evansville since 2010. DNA health-tested parents, home-raised kittens, pickup or delivery anywhere in Indiana.",
+    "title": "Maine Coon Kittens for Sale in Indiana | Indiana Maine Coon Breeder",
+    "description": "Maine Coon kittens for sale in Indiana from a health-testing Indiana breeder in Evansville since 2010. Pickup or delivery anywhere in Indiana.",
     "h1": "Maine Coon Kittens for Sale in Indiana",
-    "intro": "Royal Maine Coon Kittens is an Indiana cattery based in Evansville in the southwest of the state. We place kittens with families across Indiana, from Evansville, Newburgh and Jasper to Bloomington, Indianapolis and beyond.",
+    "intro": "Looking for Maine Coon kittens for sale in Indiana? Royal Maine Coon Kittens is an Indiana Maine Coon breeder based in Evansville, in the southwest of the state, raising home-raised kittens from DNA health-tested parents since 2010. We place kittens with families all over Indiana, from Evansville, Newburgh and Jasper to Bloomington, Indianapolis and Fort Wayne.",
     "distance": "Southwestern Indiana buyers are usually within an hour of the cattery. Central and northern Indiana buyers are 2 to 5 hours away and often choose delivery.",
     "getting": "Collect in person at 219 S Grand Ave, Evansville, IN 47713 by appointment, or choose door-to-door delivery anywhere in Indiana, priced by distance.",
     "local": "When comparing Indiana breeders, ask each one for the parents' DNA results for HCM, SMA and PKDef, veterinary records, a written health guarantee and a verifiable address you can visit. We provide all of these.",
     "faqs": [
-      { "question": "Where can I find a Maine Coon breeder in Indiana?", "answer": "Royal Maine Coon Kittens is an Indiana Maine Coon cattery at 219 S Grand Ave, Evansville, IN 47713, breeding since 2010 and delivering statewide." },
-      { "question": "Do you deliver kittens anywhere in Indiana?", "answer": "Yes. Delivery is available throughout Indiana and priced by distance, or you can collect in Evansville." },
-      { "question": "Which Indiana cities do you serve most often?", "answer": "Evansville, Newburgh, Boonville, Mount Vernon, Princeton, Jasper, Vincennes, Bloomington and Indianapolis." }
+      {
+        "question": "Where can I find Maine Coon kittens for sale in Indiana?",
+        "answer": "Royal Maine Coon Kittens is an Indiana Maine Coon breeder at 219 S Grand Ave, Evansville, IN 47713. Our current kittens, with photos and prices, are listed at royalmainecoonkiten.com/cats, and we deliver anywhere in Indiana."
+      },
+      {
+        "question": "Are there Maine Coon cat breeders in Indiana?",
+        "answer": "Yes. Royal Maine Coon Kittens in Evansville has bred Maine Coons in Indiana since 2010. Before choosing any Indiana breeder, ask for the parents’ DNA results, veterinary records and a written health guarantee."
+      },
+      {
+        "question": "How much is a Maine Coon kitten in Indiana?",
+        "answer": "A pet Maine Coon kitten from a health-testing breeder usually costs about $1,000 to $2,500 in Indiana. Our current prices are shown on each kitten’s page; delivery is priced separately."
+      },
+      {
+        "question": "Do you deliver Maine Coon kittens anywhere in Indiana?",
+        "answer": "Yes. Delivery is available throughout Indiana, including Indianapolis, Bloomington and Fort Wayne, priced by distance. Families near Evansville usually collect in person."
+      },
+      {
+        "question": "Can I visit an Indiana Maine Coon cattery before buying?",
+        "answer": "Yes. Visits are by appointment Monday to Saturday, 9:00 AM to 6:00 PM, at 219 S Grand Ave, Evansville, IN. Video calls are available if you are further away."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Maine Coon cat breeders in Indiana: what to check",
+        "paragraphs": [
+          "Indiana has only a handful of established Maine Coon catteries, and online listings for \"Maine Coon kittens for sale in Indiana\" include many scams. Before you pay a deposit to any Indiana breeder, check these points:"
+        ],
+        "bullets": [
+          "A real street address you can visit, or at least a live video call with the kitten",
+          "DNA results for both parents for HCM, SMA and PKDef",
+          "Veterinary records, vaccinations and a microchip for the kitten",
+          "A written contract and health guarantee",
+          "A price in line with the market, roughly $1,000 to $2,500 for a pet kitten from a health-testing breeder"
+        ],
+        "links": [
+          {
+            "label": "How to find a reputable breeder",
+            "to": "/blog/finding-reputable-maine-coon-breeder-evansville-in"
+          },
+          {
+            "label": "Maine Coon price guide",
+            "to": "/blog/how-much-does-a-maine-coon-kitten-cost"
+          }
+        ]
+      },
+      {
+        "heading": "Where we deliver Maine Coon kittens in Indiana",
+        "paragraphs": [
+          "Families within about an hour of Evansville usually collect in person. For the rest of Indiana we arrange door-to-door delivery, priced by distance."
+        ],
+        "bullets": [
+          "Southwest Indiana: Evansville, Newburgh, Boonville, Mount Vernon, Princeton, Jasper, Vincennes",
+          "Central Indiana: Bloomington, Indianapolis, Carmel, Fishers, Greenwood, Terre Haute",
+          "Northern Indiana: Fort Wayne, Lafayette, Muncie, South Bend"
+        ],
+        "links": [
+          {
+            "label": "Evansville",
+            "to": "/maine-coon-kittens/evansville-in"
+          },
+          {
+            "label": "Newburgh",
+            "to": "/maine-coon-kittens/newburgh-in"
+          },
+          {
+            "label": "Jasper",
+            "to": "/maine-coon-kittens/jasper-in"
+          },
+          {
+            "label": "Bloomington",
+            "to": "/maine-coon-kittens/bloomington-in"
+          },
+          {
+            "label": "Indianapolis",
+            "to": "/maine-coon-kittens/indianapolis-in"
+          },
+          {
+            "label": "Fort Wayne",
+            "to": "/maine-coon-kittens/fort-wayne-in"
+          }
+        ]
+      },
+      {
+        "heading": "Why Indiana families choose our cattery",
+        "bullets": [
+          "Breeding Maine Coons in Indiana since 2010, with 500+ kittens placed",
+          "Kittens raised cage-free in our Evansville home",
+          "Parents DNA tested clear for HCM, SMA and PKDef",
+          "Every kitten vet-checked, vaccinated, dewormed and microchipped",
+          "Written health guarantee and lifetime support"
+        ],
+        "links": [
+          {
+            "label": "See Maine Coon kittens for sale now",
+            "to": "/cats"
+          }
+        ]
+      }
     ]
   },
   {
@@ -130,17 +414,74 @@
     "place": "Kentucky",
     "type": "State",
     "state": "Kentucky",
-    "title": "Maine Coon Kittens for Kentucky Families",
-    "description": "Maine Coon kittens for Kentucky buyers from a cattery just across the river in Evansville, IN. Health-tested parents, pickup or delivery statewide.",
-    "h1": "Maine Coon Kittens for Kentucky Families",
-    "intro": "Our cattery in Evansville, Indiana sits on the Kentucky border, so western Kentucky families in Henderson and Owensboro are only minutes away, and we deliver further into Kentucky, including Louisville.",
+    "title": "Maine Coon Kittens & Cats for Sale in Kentucky",
+    "description": "Maine Coon kittens and cats for sale for Kentucky families, 15 minutes from Henderson KY. Health-tested parents, pickup or delivery statewide.",
+    "h1": "Maine Coon Kittens and Cats for Sale in Kentucky",
+    "intro": "Searching for Maine Coon kittens or cats for sale in Kentucky? Our cattery in Evansville, Indiana sits right on the Kentucky border: Henderson is about 15 minutes away and Owensboro under an hour. We deliver further into Kentucky too, including Bowling Green, Louisville and Lexington.",
     "distance": "Henderson is about 15 minutes away, Owensboro about 45 minutes to an hour, and Louisville about 2 hours.",
     "getting": "Collect in person in Evansville by appointment, or choose door-to-door delivery anywhere in Kentucky, priced by distance.",
     "local": "Buying across the state line is simple: your kitten comes with veterinary records, microchip details, the parents' DNA results and our written health guarantee, the same as for Indiana buyers.",
     "faqs": [
-      { "question": "Is there a Maine Coon breeder near western Kentucky?", "answer": "Yes. Royal Maine Coon Kittens in Evansville, IN is about 15 minutes from Henderson and under an hour from Owensboro." },
-      { "question": "Do you deliver Maine Coon kittens in Kentucky?", "answer": "Yes. Delivery is available throughout Kentucky, including Henderson, Owensboro, Bowling Green and Louisville, priced by distance." },
-      { "question": "Can Kentucky buyers visit the cattery?", "answer": "Yes. Visits are by appointment Monday to Saturday at 219 S Grand Ave, Evansville, IN 47713." }
+      {
+        "question": "Where can I buy a Maine Coon kitten in Kentucky?",
+        "answer": "Royal Maine Coon Kittens is about 15 minutes from Henderson, KY, at 219 S Grand Ave, Evansville, IN 47713, and delivers Maine Coon kittens throughout Kentucky."
+      },
+      {
+        "question": "Are there Maine Coon cats for sale in Kentucky?",
+        "answer": "Yes. Along with kittens, we occasionally rehome retired adult Maine Coons to Kentucky homes. Current listings with prices are at royalmainecoonkiten.com/cats."
+      },
+      {
+        "question": "Do you deliver Maine Coon kittens in Kentucky?",
+        "answer": "Yes. Delivery is available throughout Kentucky, including Henderson, Owensboro, Bowling Green, Louisville and Lexington, priced by distance."
+      },
+      {
+        "question": "Can Kentucky buyers visit the cattery?",
+        "answer": "Yes. Visits are by appointment Monday to Saturday at 219 S Grand Ave, Evansville, IN 47713, about 15 minutes from Henderson."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Maine Coon kittens and adult cats",
+        "paragraphs": [
+          "Most of our listings are kittens, but we occasionally rehome retired adult Maine Coons, which suit quieter homes. Every listing shows age, color, temperament and price."
+        ],
+        "links": [
+          {
+            "label": "See Maine Coons for sale now",
+            "to": "/cats"
+          }
+        ]
+      },
+      {
+        "heading": "Kentucky cities we serve",
+        "bullets": [
+          "Western Kentucky: Henderson (about 15 minutes), Owensboro (about 45 minutes to an hour), Madisonville, Paducah",
+          "South-central Kentucky: Bowling Green (about 2 hours)",
+          "Louisville (about 2 hours) and Lexington (about 3 hours)"
+        ],
+        "links": [
+          {
+            "label": "Henderson",
+            "to": "/maine-coon-kittens/henderson-ky"
+          },
+          {
+            "label": "Owensboro",
+            "to": "/maine-coon-kittens/owensboro-ky"
+          },
+          {
+            "label": "Bowling Green",
+            "to": "/maine-coon-kittens/bowling-green-ky"
+          },
+          {
+            "label": "Louisville",
+            "to": "/maine-coon-kittens/louisville-ky"
+          },
+          {
+            "label": "Lexington",
+            "to": "/maine-coon-kittens/lexington-ky"
+          }
+        ]
+      }
     ]
   }
 ]

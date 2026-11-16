@@ -102,6 +102,8 @@ const areaPages: Array<[string, string]> = [
   ['Owensboro', 'owensboro-ky'],
   ['Indianapolis', 'indianapolis-in'],
   ['Louisville', 'louisville-ky'],
+  ['Jasper', 'jasper-in'],
+  ['Bloomington', 'bloomington-in'],
 ];
 
 const homeJsonLd = [localBusinessSchema, websiteSchema, faqSchema];
@@ -485,6 +487,17 @@ export default function Home() {
               <p className="mt-2 text-sm sm:text-base text-ink/80 leading-relaxed">
                 Whether you live in Vanderburgh County, across the river in Kentucky, or in neighboring Indiana counties,
                 our cattery at <strong>219 S Grand Ave, Evansville, IN 47713</strong> provides local pickup and dedicated personal delivery.
+              </p>
+              <p className="mt-3 text-sm sm:text-base text-ink/80 leading-relaxed">
+                See{' '}
+                <Link to="/maine-coon-kittens/indiana" className="font-bold text-forest underline decoration-ember/50 underline-offset-2 hover:text-ember-600">
+                  Maine Coon kittens for sale in Indiana
+                </Link>{' '}
+                and{' '}
+                <Link to="/maine-coon-kittens/kentucky" className="font-bold text-forest underline decoration-ember/50 underline-offset-2 hover:text-ember-600">
+                  Maine Coon kittens and cats for sale in Kentucky
+                </Link>
+                .
               </p>
             </div>
 

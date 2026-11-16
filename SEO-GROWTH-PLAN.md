@@ -35,6 +35,19 @@ Each search a buyer makes should land on one page built for it. Don't create a s
 | maine coon grooming | `/blog/maine-coon-grooming-tips` |
 | reputable maine coon breeder · maine coon kitten scams | `/blog/finding-reputable-maine-coon-breeder-evansville-in` |
 
+### Semrush targets (checked 2026-11-14)
+
+| Keyword | Volume | Position then | Page now targeting it |
+|---|---|---|---|
+| maine coon kittens for sale indiana | 1,000 | #19 (home page) | `/maine-coon-kittens/indiana` (expanded to ~840 words) |
+| are maine coons hypoallergenic | 2,900 | #32 | `/blog/are-maine-coons-hypoallergenic` (rewritten, ~1,000 words + FAQ) |
+| maine coon cat breeders in indiana | 50 | #59 | `/maine-coon-kittens/indiana` ("Maine Coon cat breeders in Indiana" section) |
+| maine coon kittens for sale fort wayne | 70 | #33 | `/maine-coon-kittens/fort-wayne-in` (new) |
+| maine coon cats for sale kentucky | 40 | #8 | `/maine-coon-kittens/kentucky` (expanded) |
+| maine coon kittens kentucky / cats for sale in ky | 110 / 140 | #1 | keep: home + `/maine-coon-kittens/kentucky` |
+
+Recheck these in Semrush every 2–4 weeks. Rankings usually move 2–6 weeks after a page changes.
+
 ### Next articles to write (one or two a month)
 - Maine Coon colors explained (with photos of your own kittens)
 - Maine Coon vs Norwegian Forest Cat / vs Siberian

@@ -130,7 +130,7 @@ export default function Hero() {
             variants={fadeUp}
             className="mt-3 text-[2rem] font-extrabold leading-[1.12] tracking-tight sm:text-5xl lg:text-6xl"
           >
-            Maine Coon Kittens in Evansville, IN <span className="text-forest">Raised with Love</span>
+            Maine Coon Kittens for Sale in Evansville, IN <span className="text-forest">Raised with Love</span>
           </motion.h1>
 
           <motion.p
