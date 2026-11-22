@@ -12,6 +12,7 @@ Each search a buyer makes should land on one page built for it. Don't create a s
 |---|---|
 | maine coon kittens for sale evansville in · maine coon breeder evansville · maine coon kittens near me | `/` and `/maine-coon-kittens/evansville-in` |
 | maine coon kittens for sale · available maine coon kittens | `/cats` |
+| maine coon kittens for sale USA · Maine Coon kittens with nationwide delivery · health-tested Maine Coon kittens | `/cats` (US-wide buyers; keep the cattery's Evansville base and delivery details explicit) |
 | maine coon kittens indiana · maine coon breeders indiana | `/maine-coon-kittens/indiana` |
 | maine coon kittens kentucky · maine coon breeder kentucky | `/maine-coon-kittens/kentucky` |
 | maine coon kittens henderson ky | `/maine-coon-kittens/henderson-ky` |
@@ -106,3 +107,9 @@ Use that line character for character everywhere.
 3. Request 2–4 reviews from recent buyers.
 4. Publish one new article from the list above.
 5. Check Google Search Console → Performance and Bing Webmaster Tools → Search Performance for new keywords you're appearing for, and note them here.
+
+## 4. Immediate customer follow-up (through 2026-12-31)
+1. Reply first to people who have already asked about a kitten; share the matching listing, current price and accurate pickup/delivery options.
+2. Follow up once after 2–3 business days if they have not replied. Stop if they decline or opt out; do not bulk-message scraped contacts.
+3. Ask past buyers who opted in to updates to share the available-kittens page with friends. Request reviews only from actual buyers and never offer incentives for positive reviews.
+4. Track inquiries, source and outcome so the next round of 2027 marketing is based on real buyer questions.

@@ -19,7 +19,7 @@ export const site = {
   seoDescription:
     'Purebred, home-raised Maine Coon kittens for sale in Evansville, Indiana. Located at 219 S Grand Ave, Evansville, IN 47713. DNA health-tested, vet-checked gentle giants with in-person pickup and safe delivery to Newburgh, Henderson KY, Owensboro KY, and nationwide.',
   keywords:
-    'Maine Coon kittens for sale Evansville IN, Maine Coon breeders Evansville Indiana, Maine Coon kittens 219 S Grand Ave Evansville, Maine Coon kittens near me, Maine Coon kittens Indiana, Maine Coon kittens Kentucky, Maine Coon kittens Newburgh IN, Maine Coon kittens Henderson KY, Maine Coon kittens Owensboro KY, European Maine Coon kittens Evansville, Maine Coon adoption Evansville IN, Tri-State Maine Coon breeder, registered Maine Coon cattery Indiana',
+    'Maine Coon kittens for sale USA, Maine Coon kittens with nationwide delivery, Maine Coon kittens delivered across the United States, health-tested Maine Coon kittens, Maine Coon breeder with delivery, Maine Coon kittens for sale Evansville IN, Maine Coon breeders Evansville Indiana, Maine Coon kittens near me, Maine Coon kittens Indiana, Maine Coon kittens Kentucky, Maine Coon kittens Newburgh IN, Maine Coon kittens Henderson KY, Maine Coon kittens Owensboro KY, European Maine Coon kittens Evansville, Tri-State Maine Coon breeder',
 
   // --- Physical contact details ---
   email: 'royalmainecoonkitten159@gmail.com',

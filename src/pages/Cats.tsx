@@ -84,8 +84,8 @@ export default function Cats() {
         jsonLd={itemListSchema ? [itemListSchema, breadcrumbJsonLd] : breadcrumbJsonLd}
       />
       <PageHero
-        title="Available Maine Coon Kittens"
-        subtitle="Raised cage-free at 219 S Grand Ave, Evansville, IN 47713. Vet-checked, vaccinated, and DNA health-tested. Local cattery pickup and safe delivery to Newburgh, Henderson KY, Owensboro KY, and nationwide."
+        title="Maine Coon Kittens for Sale in the USA"
+        subtitle="Browse kittens raised at our Evansville, Indiana cattery, with photos, prices, and health details. Choose local pickup or ask about pet courier or flight nanny delivery across the United States."
         image={heroImg}
       />
 
