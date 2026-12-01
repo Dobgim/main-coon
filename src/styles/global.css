@@ -159,18 +159,22 @@
 
 .xmas-flake {
   position: absolute;
-  top: -12px;
-  border-radius: 9999px;
-  background: #fff;
-  box-shadow: 0 0 4px rgba(120, 140, 165, 0.9);
+  top: -40px;
+  color: #ffffff;
+  /* A soft blue-grey halo keeps white crystals visible on the cream pages. */
+  filter: drop-shadow(0 0 1px rgba(70, 100, 140, 0.75)) drop-shadow(0 0 3px rgba(90, 130, 175, 0.45));
   animation-name: xmas-fall;
   animation-timing-function: linear;
   animation-iteration-count: infinite;
+  will-change: transform;
 }
 
 @keyframes xmas-fall {
-  0% { transform: translate3d(0, -12px, 0); }
-  100% { transform: translate3d(var(--drift, 0px), 105vh, 0); }
+  0% { transform: translate3d(0, 0, 0) rotate(0deg); }
+  25% { transform: translate3d(calc(var(--drift, 0px) * 0.6), 27vh, 0) rotate(calc(var(--spin, 360deg) * 0.25)); }
+  50% { transform: translate3d(calc(var(--drift, 0px) * -0.2), 54vh, 0) rotate(calc(var(--spin, 360deg) * 0.5)); }
+  75% { transform: translate3d(calc(var(--drift, 0px) * 0.8), 81vh, 0) rotate(calc(var(--spin, 360deg) * 0.75)); }
+  100% { transform: translate3d(var(--drift, 0px), calc(100vh + 60px), 0) rotate(var(--spin, 360deg)); }
 }
 
 .xmas-lights {
