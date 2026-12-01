@@ -1,6 +1,8 @@
 import type { ReactNode } from 'react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
+import { CHRISTMAS } from '@/lib/holiday';
+import { HangingOrnaments } from './christmas/Ornaments';
 
 interface Props {
   title: string;
@@ -24,6 +26,12 @@ export default function PageHero({ title, subtitle, image, children, breadcrumb 
         />
       )}
       <div className="absolute inset-0 bg-gradient-to-b from-forest-800/70 via-forest-800/80 to-forest-900/90" />
+      {CHRISTMAS && (
+        <HangingOrnaments
+          className="pointer-events-none absolute right-3 top-0 w-24 opacity-90 sm:right-8 sm:w-36 lg:right-16 lg:w-48"
+          style={{ transform: 'scaleX(-1)' }}
+        />
+      )}
       <div className="container-page relative py-16 sm:py-20 md:py-24">
         <motion.nav
           initial={{ opacity: 0, y: 10 }}

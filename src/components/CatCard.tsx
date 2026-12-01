@@ -12,6 +12,8 @@ import {
   ArrowRightIcon,
 } from './Icons';
 import { getFavourites, toggleFavourite } from '@/lib/localStorage-utils';
+import { CHRISTMAS } from '@/lib/holiday';
+import { GiftBow } from './christmas/Ornaments';
 
 const statusStyles: Record<Cat['status'], string> = {
   Available: 'bg-forest-100 text-forest-700',
@@ -57,6 +59,9 @@ export default function CatCard({ cat }: { cat: Cat }) {
         >
           <HeartIcon filled={fav} className="h-5 w-5" />
         </button>
+        {CHRISTMAS && (
+          <GiftBow className="pointer-events-none absolute bottom-2 right-3 h-9 w-12 drop-shadow-md" />
+        )}
       </div>
 
       <div className="flex flex-1 flex-col p-5">

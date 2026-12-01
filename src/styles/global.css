@@ -196,6 +196,17 @@
   100% { transform: translate3d(var(--drift, 0px), calc(100vh + 60px), 0) rotate(var(--spin, 360deg)); }
 }
 
+/* Hanging ornaments sway from their thread's anchor point. */
+.xmas-sway {
+  transform-box: view-box;
+  animation: xmas-sway 6s ease-in-out infinite alternate;
+}
+
+@keyframes xmas-sway {
+  0% { transform: rotate(-4deg); }
+  100% { transform: rotate(4deg); }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .xmas-snow { display: none; }
 }

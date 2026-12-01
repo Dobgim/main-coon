@@ -1,4 +1,4 @@
-import type { CSSProperties } from 'react';
+import { useId, type CSSProperties } from 'react';
 
 /*
  * Understated seasonal botanicals: holly for the logo, a fir sprig with
@@ -6,10 +6,10 @@ import type { CSSProperties } from 'react';
  * deep burgundy, never cartoon red.
  */
 
-const GOLD = '#c9a24a';
-const GOLD_LIGHT = '#ecd391';
-const BURGUNDY = '#8e1c2b';
-const PINE = '#1f4a2d';
+export const GOLD = '#c9a24a';
+export const GOLD_LIGHT = '#ecd391';
+export const BURGUNDY = '#8e1c2b';
+export const PINE = '#1f4a2d';
 const PINE_LIGHT = '#3a7a4c';
 
 /** A holly leaf pointing along +x (length 22): three spikes per side. */
@@ -46,7 +46,7 @@ export function HollySprig({ className, style }: { className?: string; style?: C
 }
 
 /** One fir branch from (x0,y0) to (x1,y1) with needles on both sides. */
-function FirBranch({ x0, y0, x1, y1, needle = 12 }: { x0: number; y0: number; x1: number; y1: number; needle?: number }) {
+export function FirBranch({ x0, y0, x1, y1, needle = 12 }: { x0: number; y0: number; x1: number; y1: number; needle?: number }) {
   const len = Math.hypot(x1 - x0, y1 - y0);
   const ux = (x1 - x0) / len;
   const uy = (y1 - y0) / len;
@@ -82,13 +82,41 @@ function FirBranch({ x0, y0, x1, y1, needle = 12 }: { x0: number; y0: number; x1
   );
 }
 
-function Bauble({ cx, cy, r, color, shine }: { cx: number; cy: number; r: number; color: string; shine: string }) {
+/** Shared highlight-and-shadow gradient for baubles. Each SVG gets its own id via useId. */
+export function OrnamentShade({ id }: { id: string }) {
+  return (
+    <defs>
+      <radialGradient id={id} cx="0.35" cy="0.3" r="0.8">
+        <stop offset="0" stopColor="#ffffff" stopOpacity="0.15" />
+        <stop offset="1" stopColor="#000000" stopOpacity="0.35" />
+      </radialGradient>
+    </defs>
+  );
+}
+
+export function Bauble({
+  cx,
+  cy,
+  r,
+  color,
+  shine,
+  shadeId,
+  cap = true,
+}: {
+  cx: number;
+  cy: number;
+  r: number;
+  color: string;
+  shine: string;
+  shadeId: string;
+  cap?: boolean;
+}) {
   return (
     <g>
-      <line x1={cx} y1={cy - r - 9} x2={cx} y2={cy - r} stroke={GOLD} strokeWidth="0.8" />
+      {cap && <line x1={cx} y1={cy - r - 9} x2={cx} y2={cy - r} stroke={GOLD} strokeWidth="0.8" />}
       <rect x={cx - r * 0.28} y={cy - r - 3} width={r * 0.56} height="4" rx="1" fill={GOLD} />
       <circle cx={cx} cy={cy} r={r} fill={color} />
-      <circle cx={cx} cy={cy} r={r} fill="url(#orn-shade)" />
+      <circle cx={cx} cy={cy} r={r} fill={`url(#${shadeId})`} />
       <ellipse cx={cx - r * 0.35} cy={cy - r * 0.38} rx={r * 0.22} ry={r * 0.14} fill={shine} opacity="0.75" transform={`rotate(-35 ${cx - r * 0.35} ${cy - r * 0.38})`} />
     </g>
   );
@@ -96,21 +124,17 @@ function Bauble({ cx, cy, r, color, shine }: { cx: number; cy: number; r: number
 
 /** Fir sprig with gold and burgundy ornaments, made to tuck over a photo corner. */
 export function EvergreenCorner({ className, style }: { className?: string; style?: CSSProperties }) {
+  const shade = useId().replace(/:/g, '');
   return (
     <svg viewBox="0 0 220 150" className={className} style={style} aria-hidden="true" focusable="false">
-      <defs>
-        <radialGradient id="orn-shade" cx="0.35" cy="0.3" r="0.8">
-          <stop offset="0" stopColor="#ffffff" stopOpacity="0.15" />
-          <stop offset="1" stopColor="#000000" stopOpacity="0.35" />
-        </radialGradient>
-      </defs>
+      <OrnamentShade id={shade} />
       <FirBranch x0={10} y0={20} x1={200} y1={8} needle={15} />
       <FirBranch x0={14} y0={26} x1={150} y1={70} needle={14} />
       <FirBranch x0={8} y0={16} x1={70} y1={120} needle={12} />
       <FirBranch x0={60} y0={18} x1={120} y1={-4} needle={9} />
-      <Bauble cx={96} cy={64} r={15} color={GOLD} shine={GOLD_LIGHT} />
-      <Bauble cx={130} cy={44} r={11} color={BURGUNDY} shine="#e58a96" />
-      <Bauble cx={54} cy={84} r={10} color={PINE} shine="#9fd0ab" />
+      <Bauble cx={96} cy={64} r={15} color={GOLD} shine={GOLD_LIGHT} shadeId={shade} />
+      <Bauble cx={130} cy={44} r={11} color={BURGUNDY} shine="#e58a96" shadeId={shade} />
+      <Bauble cx={54} cy={84} r={10} color={PINE} shine="#9fd0ab" shadeId={shade} />
     </svg>
   );
 }

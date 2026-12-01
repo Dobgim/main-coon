@@ -3,6 +3,8 @@ import { motion } from 'framer-motion';
 import Seo from '@/components/Seo';
 import pageMeta from '@/data/pageMeta.json';
 import Hero from '@/components/Hero';
+import { CHRISTMAS } from '@/lib/holiday';
+import ChristmasPlanning from '@/components/christmas/ChristmasPlanning';
 import { localBusinessSchema, site, BUSINESS_ID, WEBSITE_ID } from '@/data/site';
 import siteFaqs from '@/data/siteFaqs.json';
 import CatSlideshow from '@/components/CatSlideshow';
@@ -148,6 +150,8 @@ export default function Home() {
           </Link>
         </div>
       </section>
+
+      {CHRISTMAS && <ChristmasPlanning />}
 
       {/* Cat photo slideshow */}
       <CatSlideshow />
