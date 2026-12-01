@@ -145,8 +145,27 @@
 /* ───────────────────────── Christmas decorations ───────────────────────── */
 .xmas-banner {
   background:
-    repeating-linear-gradient(135deg, rgba(255, 255, 255, 0.07) 0 12px, transparent 12px 24px),
-    linear-gradient(90deg, #a8141c, #d42a2a 50%, #a8141c);
+    radial-gradient(ellipse at 50% -40%, rgba(201, 162, 74, 0.22), transparent 60%),
+    linear-gradient(90deg, #13301f, #1b3d27 50%, #13301f);
+  border-bottom: 1px solid rgba(201, 162, 74, 0.45);
+}
+
+.xmas-rule {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2px;
+  pointer-events: none;
+  background: linear-gradient(90deg, transparent, #c9a24a 15%, #ecd391 50%, #c9a24a 85%, transparent);
+  background-size: 200% 100%;
+  animation: xmas-shimmer 8s ease-in-out infinite alternate;
+  opacity: 0.85;
+}
+
+@keyframes xmas-shimmer {
+  0% { background-position: 0% 0; }
+  100% { background-position: 100% 0; }
 }
 
 .xmas-snow {
@@ -161,8 +180,8 @@
   position: absolute;
   top: -40px;
   color: #ffffff;
-  /* A soft blue-grey halo keeps white crystals visible on the cream pages. */
-  filter: drop-shadow(0 0 1px rgba(70, 100, 140, 0.75)) drop-shadow(0 0 3px rgba(90, 130, 175, 0.45));
+  /* A faint slate halo keeps white crystals legible on the cream pages. */
+  filter: drop-shadow(0 0 1px rgba(80, 105, 135, 0.55));
   animation-name: xmas-fall;
   animation-timing-function: linear;
   animation-iteration-count: infinite;
@@ -175,59 +194,6 @@
   50% { transform: translate3d(calc(var(--drift, 0px) * -0.2), 54vh, 0) rotate(calc(var(--spin, 360deg) * 0.5)); }
   75% { transform: translate3d(calc(var(--drift, 0px) * 0.8), 81vh, 0) rotate(calc(var(--spin, 360deg) * 0.75)); }
   100% { transform: translate3d(var(--drift, 0px), calc(100vh + 60px), 0) rotate(var(--spin, 360deg)); }
-}
-
-.xmas-lights {
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: -13px;
-  height: 18px;
-  pointer-events: none;
-}
-
-.xmas-wire {
-  position: absolute;
-  left: 0;
-  right: 0;
-  top: 3px;
-  height: 2px;
-  background: #1f4a2d;
-  opacity: 0.55;
-}
-
-.xmas-bulbs {
-  position: absolute;
-  inset: 0;
-  display: flex;
-  justify-content: space-around;
-}
-
-.xmas-bulb {
-  position: relative;
-  margin-top: 5px;
-  width: 8px;
-  height: 12px;
-  border-radius: 50% 50% 50% 50% / 40% 40% 60% 60%;
-  background: var(--bulb);
-  box-shadow: 0 0 8px 2px var(--bulb);
-  animation: xmas-twinkle 1.8s ease-in-out infinite alternate;
-}
-
-.xmas-bulb::before {
-  content: '';
-  position: absolute;
-  top: -3px;
-  left: 2px;
-  width: 4px;
-  height: 4px;
-  border-radius: 1px;
-  background: #2b2a28;
-}
-
-@keyframes xmas-twinkle {
-  0% { opacity: 1; filter: brightness(1.15); }
-  100% { opacity: 0.5; filter: brightness(0.85); box-shadow: 0 0 2px 0 var(--bulb); }
 }
 
 @media (prefers-reduced-motion: reduce) {

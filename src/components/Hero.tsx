@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { PawIcon, ArrowRightIcon, HeartIcon } from './Icons';
 import { CHRISTMAS } from '@/lib/holiday';
-import SantaHat from './christmas/SantaHat';
+import { EvergreenCorner } from './christmas/Botanicals';
 
 const heroImages = [
   {
@@ -102,9 +102,8 @@ export default function Hero() {
           </div>
 
           {CHRISTMAS && (
-            <SantaHat
-              className="pointer-events-none absolute -left-5 -top-9 z-20 h-16 w-20 drop-shadow-lg sm:-left-7 sm:-top-12 sm:h-24 sm:w-28"
-              style={{ transform: 'rotate(-20deg)' }}
+            <EvergreenCorner
+              className="pointer-events-none absolute -left-4 -top-6 z-20 h-auto w-36 drop-shadow-md sm:-left-6 sm:-top-8 sm:w-52"
             />
           )}
 
