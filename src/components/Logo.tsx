@@ -1,3 +1,6 @@
+import { CHRISTMAS } from '@/lib/holiday';
+import SantaHat from './christmas/SantaHat';
+
 interface LogoProps {
   className?: string;
   /** When false, only the cat-badge mark is rendered (no wordmark). */
@@ -14,6 +17,13 @@ export default function Logo({ className, withText = true, variant = 'dark' }: L
   const titleColor = variant === 'light' ? '#ffffff' : '#235c35';
   return (
     <span className={`inline-flex items-center gap-3 ${className ?? ''}`}>
+      <span className="relative shrink-0">
+      {CHRISTMAS && (
+        <SantaHat
+          className="pointer-events-none absolute -left-2.5 -top-4 z-10 h-7 w-8 drop-shadow"
+          style={{ transform: 'rotate(-18deg)' }}
+        />
+      )}
       <svg
         viewBox="0 0 64 64"
         className="h-10 w-10 shrink-0"
@@ -45,6 +55,7 @@ export default function Logo({ className, withText = true, variant = 'dark' }: L
           strokeLinecap="round"
         />
       </svg>
+      </span>
       {withText && (
         <span className="flex flex-col leading-none">
           <span

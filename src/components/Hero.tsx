@@ -2,6 +2,8 @@ import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { PawIcon, ArrowRightIcon, HeartIcon } from './Icons';
+import { CHRISTMAS } from '@/lib/holiday';
+import SantaHat from './christmas/SantaHat';
 
 const heroImages = [
   {
@@ -98,6 +100,13 @@ export default function Hero() {
               ))}
             </div>
           </div>
+
+          {CHRISTMAS && (
+            <SantaHat
+              className="pointer-events-none absolute -left-5 -top-9 z-20 h-16 w-20 drop-shadow-lg sm:-left-7 sm:-top-12 sm:h-24 sm:w-28"
+              style={{ transform: 'rotate(-20deg)' }}
+            />
+          )}
 
           <motion.div
             className="absolute -bottom-5 -left-5 z-10 hidden rounded-2xl bg-white p-4 shadow-lift ring-1 ring-black/5 sm:block"

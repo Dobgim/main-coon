@@ -5,6 +5,9 @@ import Footer from './components/Footer';
 import ScrollToTop from './components/ScrollToTop';
 import PageLoader from './components/PageLoader';
 import { CartProvider } from './lib/cart';
+import { CHRISTMAS } from './lib/holiday';
+import HolidayBanner from './components/christmas/HolidayBanner';
+import Snowfall from './components/christmas/Snowfall';
 
 // Admin dashboard is fully isolated (its own chrome, no public header/footer).
 const AdminApp = lazy(() => import('./admin/AdminApp'));
@@ -45,6 +48,8 @@ export default function App() {
     <CartProvider>
       <div className="flex min-h-screen flex-col bg-cream">
         <ScrollToTop />
+        {CHRISTMAS && <HolidayBanner />}
+        {CHRISTMAS && <Snowfall />}
         <Header />
         <main id="main" className="flex-1">
           <Suspense fallback={<PageLoader />}>
