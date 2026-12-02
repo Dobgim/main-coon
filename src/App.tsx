@@ -8,6 +8,7 @@ import { CartProvider } from './lib/cart';
 import { CHRISTMAS } from './lib/holiday';
 import HolidayBanner from './components/christmas/HolidayBanner';
 import Snowfall from './components/christmas/Snowfall';
+import ChristmasWelcome from './components/christmas/ChristmasWelcome';
 
 // Admin dashboard is fully isolated (its own chrome, no public header/footer).
 const AdminApp = lazy(() => import('./admin/AdminApp'));
@@ -50,6 +51,7 @@ export default function App() {
         <ScrollToTop />
         {CHRISTMAS && <HolidayBanner />}
         {CHRISTMAS && <Snowfall />}
+        {CHRISTMAS && <ChristmasWelcome />}
         <Header />
         <main id="main" className="flex-1">
           <Suspense fallback={<PageLoader />}>

@@ -207,6 +207,28 @@
   100% { transform: rotate(4deg); }
 }
 
+/* Christmas welcome pop-up */
+.xmas-welcome-backdrop { animation: xmas-fade 0.35s ease both; }
+.xmas-welcome-card { animation: xmas-rise 0.5s cubic-bezier(0.22, 1, 0.36, 1) both; }
+
+@keyframes xmas-fade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes xmas-rise {
+  from { opacity: 0; transform: translateY(28px) scale(0.98); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.xmas-twinkle { animation: xmas-twinkle-dot 2.2s ease-in-out infinite alternate; }
+@keyframes xmas-twinkle-dot {
+  from { opacity: 0.25; }
+  to { opacity: 1; }
+}
+
+.xmas-star { transform-box: view-box; animation: xmas-star-glow 3s ease-in-out infinite alternate; }
+@keyframes xmas-star-glow {
+  from { transform: scale(0.94); filter: brightness(0.95); }
+  to { transform: scale(1.06); filter: brightness(1.2); }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .xmas-snow { display: none; }
 }
