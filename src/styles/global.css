@@ -173,3 +173,12 @@
   from { transform: translateX(-20%); }
   to { transform: translateX(120%); }
 }
+
+@layer components {
+  .footer-heading {
+    @apply text-sm font-bold uppercase tracking-wider text-gold-300;
+  }
+  .footer-badge {
+    @apply inline-flex items-center gap-1 rounded-full border border-white/10 bg-white/10 px-3 py-1 text-xs font-medium backdrop-blur-sm;
+  }
+}

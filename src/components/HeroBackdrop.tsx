@@ -13,6 +13,7 @@ export const BACKDROP_SLOTS = {
   rehomed: 3,
   blog: 4,
   contact: 5,
+  footer: 6,
 } as const;
 
 export type BackdropSlot = keyof typeof BACKDROP_SLOTS;
@@ -44,7 +45,14 @@ function buildPool(cats: Cat[]): string[] {
  * Full-bleed sliding background of real kitten photos: a slow zoom with a
  * soft crossfade, under a navy overlay that keeps the text readable.
  */
-export default function HeroBackdrop({ slot }: { slot: BackdropSlot }) {
+export default function HeroBackdrop({
+  slot,
+  deep = false,
+}: {
+  slot: BackdropSlot;
+  /** Heavier overlay and lazy loading, for small text below the fold (footer). */
+  deep?: boolean;
+}) {
   const { cats } = useCats();
   const images = useMemo(() => {
     const start = BACKDROP_SLOTS[slot] * PER_PAGE;
@@ -72,7 +80,7 @@ export default function HeroBackdrop({ slot }: { slot: BackdropSlot }) {
           key={src}
           src={src}
           alt=""
-          loading={i === 0 ? 'eager' : 'lazy'}
+          loading={i === 0 && !deep ? 'eager' : 'lazy'}
           decoding="async"
           className={`absolute inset-0 h-full w-full object-cover transition-[opacity,transform] ease-out ${
             i === index ? 'scale-110 opacity-100' : 'scale-100 opacity-0'
@@ -81,7 +89,13 @@ export default function HeroBackdrop({ slot }: { slot: BackdropSlot }) {
         />
       ))}
       {/* Navy overlay for legible text, a touch lighter in the middle */}
-      <div className="absolute inset-0 bg-gradient-to-b from-forest-900/75 via-forest-900/50 to-forest-900/85" />
+      <div
+        className={`absolute inset-0 bg-gradient-to-b ${
+          deep
+            ? 'from-forest-900/80 via-forest-900/[0.68] to-forest-900/90'
+            : 'from-forest-900/75 via-forest-900/50 to-forest-900/85'
+        }`}
+      />
       <div
         className="absolute inset-0"
         style={{ background: 'radial-gradient(ellipse 60% 55% at 50% 0%, rgba(201,162,74,0.18), transparent 70%)' }}
