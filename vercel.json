@@ -5,24 +5,31 @@
   "redirects": [
     {
       "source": "/:path*",
-      "has": [{ "type": "host", "value": "royalmainecoonkiten.com" }],
-      "destination": "https://elightkittenempire.com/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "royalmainecoonkiten.com"
+        }
+      ],
+      "destination": "https://www.elightkittenempire.com/:path*",
       "permanent": true
     },
     {
       "source": "/:path*",
-      "has": [{ "type": "host", "value": "www.royalmainecoonkiten.com" }],
-      "destination": "https://elightkittenempire.com/:path*",
-      "permanent": true
-    },
-    {
-      "source": "/:path*",
-      "has": [{ "type": "host", "value": "www.elightkittenempire.com" }],
-      "destination": "https://elightkittenempire.com/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.royalmainecoonkiten.com"
+        }
+      ],
+      "destination": "https://www.elightkittenempire.com/:path*",
       "permanent": true
     }
   ],
   "rewrites": [
-    { "source": "/((?!api/).*)", "destination": "/index.html" }
+    {
+      "source": "/((?!api/).*)",
+      "destination": "/index.html"
+    }
   ]
 }

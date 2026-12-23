@@ -15,7 +15,7 @@ export const site = {
 
   // --- SEO ---
   // Your live domain (no trailing slash). Used for canonical URLs & sitemap.
-  url: 'https://elightkittenempire.com',
+  url: 'https://www.elightkittenempire.com',
   seoDescription:
     'Purebred, home-raised Maine Coon kittens for sale in Evansville, Indiana. Located at 219 S Grand Ave, Evansville, IN 47713. DNA health-tested, vet-checked gentle giants with in-person pickup and safe delivery to Newburgh, Henderson KY, Owensboro KY, and nationwide.',
   keywords:

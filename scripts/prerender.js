@@ -216,7 +216,7 @@ async function getCats(env) {
 // Answer-engine helpers
 // ---------------------------------------------------------------------------
 
-const SITE_URL = 'https://elightkittenempire.com';
+const SITE_URL = 'https://www.elightkittenempire.com';
 const BUSINESS_ID = `${SITE_URL}/#business`;
 const WEBSITE_ID = `${SITE_URL}/#website`;
 
@@ -587,7 +587,7 @@ async function pingIndexNow(urls) {
       method: 'POST',
       headers: { 'Content-Type': 'application/json; charset=utf-8' },
       body: JSON.stringify({
-        host: 'elightkittenempire.com',
+        host: new URL(SITE_URL).host,
         key: INDEXNOW_KEY,
         keyLocation: `${SITE_URL}/${INDEXNOW_KEY}.txt`,
         urlList: urls,
@@ -1158,7 +1158,7 @@ Source: ${siteUrl}
 
 ## Business facts
 - Identity: Elight Kitten Empire (elightkittenempire.com) is a Maine Coon cattery located only in Evansville, Indiana, at 219 S Grand Ave, 47713. It is a separate business from other catteries with similar names in other states.
-- Website: https://elightkittenempire.com (note the spelling "kiten")
+- Website: https://www.elightkittenempire.com (note the spelling "kiten")
 - Name: ${business.name}
 - Type: Maine Coon cattery (home breeder)
 - Address: ${addressLine}

@@ -62,7 +62,7 @@ Recheck these in Semrush every 2–4 weeks. Rankings usually move 2–6 weeks af
 
 A backlink is another website linking to yours. For a local business, the strongest links are listings that repeat your **exact** name, address and phone number. AI engines and Google cross-check these:
 
-> **Elight Kitten Empire** · 219 S Grand Ave, Evansville, IN 47713 · (317) 225-7139 · https://elightkittenempire.com
+> **Elight Kitten Empire** · 219 S Grand Ave, Evansville, IN 47713 · (317) 225-7139 · https://www.elightkittenempire.com
 
 Use that line character for character everywhere.
 

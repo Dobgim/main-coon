@@ -1,7 +1,7 @@
-# Elight Kitten Empire — https://elightkittenempire.com
+# Elight Kitten Empire — https://www.elightkittenempire.com
 # Search engines and AI answer engines are welcome to read and cite this site.
-# Machine-readable summary: https://elightkittenempire.com/llms.txt
-# Full knowledge file:      https://elightkittenempire.com/llms-full.txt
+# Machine-readable summary: https://www.elightkittenempire.com/llms.txt
+# Full knowledge file:      https://www.elightkittenempire.com/llms-full.txt
 
 User-agent: *
 Allow: /
@@ -35,4 +35,4 @@ Disallow: /checkout
 Disallow: /cart
 Disallow: /invoice
 
-Sitemap: https://elightkittenempire.com/sitemap.xml
+Sitemap: https://www.elightkittenempire.com/sitemap.xml
