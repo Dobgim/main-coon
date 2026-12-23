@@ -1,5 +1,6 @@
 import { lazy, Suspense } from 'react';
 import { Route, Routes, useLocation } from 'react-router-dom';
+import { motion } from 'framer-motion';
 import Header from './components/Header';
 import Footer from './components/Footer';
 import ScrollToTop from './components/ScrollToTop';
@@ -9,6 +10,7 @@ import { CHRISTMAS } from './lib/holiday';
 import HolidayBanner from './components/christmas/HolidayBanner';
 import Snowfall from './components/christmas/Snowfall';
 import ChristmasWelcome from './components/christmas/ChristmasWelcome';
+import ScrollProgress from './components/motion/ScrollProgress';
 
 // Admin dashboard is fully isolated (its own chrome, no public header/footer).
 const AdminApp = lazy(() => import('./admin/AdminApp'));
@@ -49,12 +51,20 @@ export default function App() {
     <CartProvider>
       <div className="flex min-h-screen flex-col bg-cream">
         <ScrollToTop />
+        <ScrollProgress />
         {CHRISTMAS && <HolidayBanner />}
         {CHRISTMAS && <Snowfall />}
         {CHRISTMAS && <ChristmasWelcome />}
         <Header />
         <main id="main" className="flex-1">
           <Suspense fallback={<PageLoader />}>
+            {/* Each page fades and rises in on navigation. */}
+            <motion.div
+              key={pathname}
+              initial={{ opacity: 0, y: 14 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.45, ease: [0.16, 1, 0.3, 1] }}
+            >
             <Routes>
               <Route path="/" element={<Home />} />
               <Route path="/about" element={<About />} />
@@ -75,6 +85,7 @@ export default function App() {
               <Route path="/maine-coon-kittens/:slug" element={<LocationPage />} />
               <Route path="*" element={<NotFound />} />
             </Routes>
+            </motion.div>
           </Suspense>
         </main>
         <Footer />

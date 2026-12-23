@@ -78,8 +78,33 @@
   }
 
   .btn {
-    @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold
-      transition-all duration-200 min-h-[44px] focus-visible:outline-none;
+    @apply relative isolate inline-flex items-center justify-center gap-2 overflow-hidden rounded-full px-6 py-3 text-sm font-semibold
+      transition-all duration-300 min-h-[44px] focus-visible:outline-none;
+  }
+
+  /* A soft light sweep across solid buttons on hover. */
+  .btn-primary::after,
+  .btn-accent::after,
+  .btn-gold::after {
+    content: '';
+    @apply pointer-events-none absolute inset-y-0 left-0 -z-0 w-1/3 bg-gradient-to-r from-transparent via-white/35 to-transparent opacity-0;
+    transform: translateX(-120%) skewX(-20deg);
+  }
+  .btn-primary:hover::after,
+  .btn-accent:hover::after,
+  .btn-gold:hover::after {
+    @apply animate-shine opacity-100;
+  }
+
+  .btn-gold {
+    @apply btn bg-gradient-to-b from-gold-300 to-gold-600 text-forest-900 shadow-gold hover:-translate-y-0.5 hover:brightness-105;
+  }
+
+  /* Shimmering gold headline text. */
+  .text-gold-gradient {
+    @apply animate-shimmer bg-clip-text text-transparent;
+    background-image: linear-gradient(100deg, #a9822f 0%, #e3c77d 25%, #c9a24a 50%, #f0d78f 75%, #a9822f 100%);
+    background-size: 200% auto;
   }
 
   .btn-primary {
@@ -231,4 +256,11 @@
 
 @media (prefers-reduced-motion: reduce) {
   .xmas-snow { display: none; }
+}
+
+/* Page loader progress sweep */
+.loader-bar { animation: loader-slide 1.1s ease-in-out infinite alternate; }
+@keyframes loader-slide {
+  from { transform: translateX(-20%); }
+  to { transform: translateX(120%); }
 }

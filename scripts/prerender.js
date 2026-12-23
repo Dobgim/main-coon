@@ -466,7 +466,7 @@ function catImageAlt(name, color, index = 0) {
 }
 
 function imgTag(src, alt) {
-  return `<img src="${esc(src)}" alt="${esc(alt)}" loading="lazy" style="max-width:100%;height:auto;border-radius:12px" />`;
+  return `<img src="${esc(src)}" alt="${esc(alt)}" loading="lazy" width="640" height="360" style="max-width:100%;height:auto;max-height:360px;object-fit:cover;border-radius:18px" />`;
 }
 
 function loadBlogFaqs() {

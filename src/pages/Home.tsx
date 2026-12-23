@@ -12,6 +12,7 @@ import SectionHeading from '@/components/SectionHeading';
 import CatGrid from '@/components/CatGrid';
 import RehomedCard from '@/components/RehomedCard';
 import Reveal from '@/components/Reveal';
+import CountUp from '@/components/motion/CountUp';
 import {
   ArrowRightIcon,
   HeartIcon,
@@ -134,18 +135,18 @@ export default function Home() {
       <Hero />
 
       {/* Tagline band */}
-      <section className="bg-forest text-white">
-        <div className="container-page flex flex-col items-center gap-4 py-10 text-center md:flex-row md:justify-between md:text-left">
+      <section className="border-b border-gold-200/60 bg-gradient-to-b from-sand/60 to-cream">
+        <div className="container-page flex flex-col items-center gap-5 py-12 text-center md:flex-row md:justify-between md:text-left">
           <div>
-            <h2 className="text-2xl font-extrabold text-white sm:text-3xl">
+            <h2 className="text-2xl font-extrabold sm:text-3xl">
               Evansville's Premier Maine Coon Cattery
             </h2>
-            <p className="mt-2 max-w-2xl text-cream/80">
+            <p className="mt-2 max-w-2xl text-muted">
               Specializing in healthy, giant European and American Maine Coons with affectionate, dog-like temperaments.
               Raised at 219 S Grand Ave, Evansville, IN 47713 — serving Indiana, Kentucky, and families across the US.
             </p>
           </div>
-          <Link to="/cats" className="btn-accent shrink-0 text-base">
+          <Link to="/cats" className="btn-primary shrink-0 text-base">
             View available kittens <ArrowRightIcon className="h-5 w-5" />
           </Link>
         </div>
@@ -172,9 +173,10 @@ export default function Home() {
               whileInView="visible"
               viewport={{ once: true, margin: '-60px' }}
               variants={cardVariants}
-              className="card p-7 text-center transition hover:-translate-y-1 hover:shadow-lift"
+              className="card group relative overflow-hidden p-7 text-center transition duration-500 hover:-translate-y-2 hover:shadow-lift"
             >
-              <span className="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl bg-forest-50 text-forest-600">
+              <span className="absolute inset-x-0 top-0 h-1 origin-left scale-x-0 bg-gradient-to-r from-gold-300 via-gold-500 to-forest-500 transition-transform duration-500 group-hover:scale-x-100" aria-hidden="true" />
+              <span className="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl bg-forest-50 text-forest-600 transition duration-500 group-hover:rotate-[-6deg] group-hover:scale-110 group-hover:bg-gradient-to-br group-hover:from-gold-200 group-hover:to-gold-400 group-hover:text-forest-900">
                 {s.icon}
               </span>
               <h3 className="mt-5 text-lg font-extrabold text-forest-800">{s.title}</h3>
@@ -244,7 +246,9 @@ export default function Home() {
                 { n: '100%', l: 'Health guaranteed' },
               ].map((s) => (
                 <div key={s.l}>
-                  <p className="text-3xl font-extrabold text-forest">{s.n}</p>
+                  <p className="text-3xl font-extrabold text-forest">
+                    <CountUp value={s.n} />
+                  </p>
                   <p className="mt-0.5 text-sm text-muted">{s.l}</p>
                 </div>
               ))}
@@ -283,8 +287,9 @@ export default function Home() {
       </section>
 
       {/* How adoption works */}
-      <section className="bg-forest-800 py-16 text-white md:py-24">
-        <div className="container-page">
+      <section className="relative overflow-hidden bg-forest-900 py-16 text-white md:py-24">
+        <div className="absolute inset-0" aria-hidden="true" style={{ background: 'radial-gradient(ellipse 50% 60% at 100% 0%, rgba(201,162,74,0.16), transparent 70%)' }} />
+        <div className="container-page relative">
           <SectionHeading
             eyebrow="Simple process"
             title={
@@ -310,19 +315,19 @@ export default function Home() {
               >
                 {/* Connector line (desktop) */}
                 {i < adoptionSteps.length - 1 && (
-                  <div className="absolute left-full top-7 hidden h-px w-8 bg-white/20 lg:block" />
+                  <div className="absolute left-[4.5rem] right-0 top-7 hidden h-px bg-gradient-to-r from-gold-400/60 to-transparent lg:block" />
                 )}
-                <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-white/10 text-ember">
+                <div className="flex h-14 w-14 items-center justify-center rounded-2xl border border-gold-400/30 bg-white/5 text-gold-300 transition duration-500 hover:scale-110 hover:bg-gold-400/15">
                   {step.icon}
                 </div>
-                <span className="mt-4 text-sm font-bold text-ember">{step.step}</span>
+                <span className="mt-4 font-heading text-sm font-bold tracking-widest text-gold-300">{step.step}</span>
                 <h3 className="mt-2 text-lg font-extrabold text-white">{step.title}</h3>
                 <p className="mt-2 text-sm leading-relaxed text-cream/75">{step.text}</p>
               </motion.div>
             ))}
           </div>
           <div className="mt-12 text-center">
-            <Link to="/cats" className="btn-accent text-base">
+            <Link to="/cats" className="btn-gold text-base">
               Browse available kittens <ArrowRightIcon className="h-5 w-5" />
             </Link>
           </div>

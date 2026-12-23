@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react';
-import { PawIcon } from './Icons';
+import { motion } from 'framer-motion';
 
 interface Props {
   eyebrow?: string;
@@ -9,6 +9,9 @@ interface Props {
   className?: string;
 }
 
+const ease = [0.16, 1, 0.3, 1] as const;
+
+/** Section heading with a gold eyebrow label; fades up as it scrolls into view. */
 export default function SectionHeading({
   eyebrow,
   title,
@@ -16,23 +19,41 @@ export default function SectionHeading({
   align = 'center',
   className,
 }: Props) {
+  const centered = align === 'center';
   return (
-    <div
-      className={[
-        align === 'center' ? 'mx-auto text-center' : 'text-left',
-        'max-w-2xl',
-        className ?? '',
-      ].join(' ')}
+    <motion.div
+      initial="hidden"
+      whileInView="show"
+      viewport={{ once: true, margin: '-60px' }}
+      variants={{ hidden: {}, show: { transition: { staggerChildren: 0.08 } } }}
+      className={[centered ? 'mx-auto text-center' : 'text-left', 'max-w-2xl', className ?? ''].join(' ')}
     >
       {eyebrow && (
-        <span className="badge inline-flex items-center gap-1.5 bg-forest-50 text-forest-700">
-          <PawIcon className="h-3.5 w-3.5" /> {eyebrow}
-        </span>
+        <motion.span
+          variants={{ hidden: { opacity: 0, y: 10 }, show: { opacity: 1, y: 0, transition: { duration: 0.5, ease } } }}
+          className={`inline-flex items-center gap-3 font-heading text-[11px] font-semibold uppercase tracking-[0.26em] text-gold-600 ${
+            centered ? 'justify-center' : ''
+          }`}
+        >
+          <span className="h-px w-8 bg-gradient-to-r from-transparent to-gold-500" aria-hidden="true" />
+          {eyebrow}
+          {centered && <span className="h-px w-8 bg-gradient-to-l from-transparent to-gold-500" aria-hidden="true" />}
+        </motion.span>
       )}
-      <h2 className="mt-3 text-3xl font-extrabold tracking-tight sm:text-4xl">{title}</h2>
+      <motion.h2
+        variants={{ hidden: { opacity: 0, y: 18 }, show: { opacity: 1, y: 0, transition: { duration: 0.7, ease } } }}
+        className="mt-3 text-3xl font-extrabold tracking-tight sm:text-4xl"
+      >
+        {title}
+      </motion.h2>
       {description && (
-        <p className="mt-4 text-base leading-relaxed text-muted">{description}</p>
+        <motion.p
+          variants={{ hidden: { opacity: 0, y: 14 }, show: { opacity: 1, y: 0, transition: { duration: 0.7, ease } } }}
+          className="mt-4 text-base leading-relaxed text-muted"
+        >
+          {description}
+        </motion.p>
       )}
-    </div>
+    </motion.div>
   );
 }

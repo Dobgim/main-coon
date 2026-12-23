@@ -35,6 +35,17 @@ export default {
           600: '#d94a00',
           700: '#b43c05',
         },
+        // Brand gold for the Elight Kitten Empire crown and accents
+        gold: {
+          100: '#f7eed3',
+          200: '#efdca6',
+          300: '#e3c77d',
+          400: '#d6b25f',
+          500: '#c9a24a',
+          DEFAULT: '#c9a24a',
+          600: '#a9822f',
+          700: '#8a6a22',
+        },
         cream: '#faf7f1',
         sand: '#f3ece0',
         ink: '#2b2a28',
@@ -48,6 +59,7 @@ export default {
         soft: '0 10px 30px -12px rgba(43, 42, 40, 0.18)',
         lift: '0 22px 45px -18px rgba(43, 42, 40, 0.30)',
         glow: '0 0 0 4px rgba(242, 92, 10, 0.18)',
+        gold: '0 18px 40px -16px rgba(169, 130, 47, 0.55)',
       },
       borderRadius: {
         '4xl': '2rem',
@@ -65,11 +77,30 @@ export default {
           '0%, 100%': { transform: 'translateY(0)' },
           '50%': { transform: 'translateY(-10px)' },
         },
+        marquee: {
+          '0%': { transform: 'translateX(0)' },
+          '100%': { transform: 'translateX(-50%)' },
+        },
+        shine: {
+          '0%': { transform: 'translateX(-120%) skewX(-20deg)' },
+          '100%': { transform: 'translateX(220%) skewX(-20deg)' },
+        },
+        'spin-slow': {
+          to: { transform: 'rotate(360deg)' },
+        },
+        shimmer: {
+          '0%': { backgroundPosition: '0% 50%' },
+          '100%': { backgroundPosition: '200% 50%' },
+        },
       },
       animation: {
         'fade-up': 'fade-up 0.7s ease forwards',
         'pulse-soft': 'pulse-soft 2.4s ease-in-out infinite',
         float: 'float 6s ease-in-out infinite',
+        marquee: 'marquee 38s linear infinite',
+        shine: 'shine 0.9s ease',
+        'spin-slow': 'spin-slow 40s linear infinite',
+        shimmer: 'shimmer 6s linear infinite',
       },
       backgroundImage: {
         'paw-pattern':
