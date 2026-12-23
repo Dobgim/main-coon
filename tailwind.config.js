@@ -4,19 +4,21 @@ export default {
   theme: {
     extend: {
       colors: {
-        // Warm, compassionate animal-rescue palette
+        // Navy and gold brand palette
+        // Primary brand scale: deep navy. (Kept under the `forest` key so
+        // every existing class follows the new palette.)
         forest: {
-          50: '#f1f8f2',
-          100: '#dcefdf',
-          200: '#bbe0c1',
-          300: '#8ecb98',
-          400: '#5aae6a',
-          500: '#3a9150',
-          DEFAULT: '#3a9150',
-          600: '#2a7440',
-          700: '#235c35',
-          800: '#1f4a2d',
-          900: '#1b3d27',
+          50: '#f3f6fb',
+          100: '#e2e9f3',
+          200: '#c4d1e4',
+          300: '#94a9c9',
+          400: '#607ca6',
+          500: '#3d5a86',
+          DEFAULT: '#3d5a86',
+          600: '#2d4771',
+          700: '#23385b',
+          800: '#1a2b47',
+          900: '#111d33',
         },
         sky: {
           DEFAULT: '#2f8fd6',
@@ -104,7 +106,7 @@ export default {
       },
       backgroundImage: {
         'paw-pattern':
-          "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'%3E%3Cg fill='%233a9150' fill-opacity='0.05'%3E%3Ccircle cx='30' cy='34' r='8'/%3E%3Ccircle cx='18' cy='22' r='3.5'/%3E%3Ccircle cx='30' cy='18' r='3.5'/%3E%3Ccircle cx='42' cy='22' r='3.5'/%3E%3C/g%3E%3C/svg%3E\")",
+          "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'%3E%3Cg fill='%231a2b47' fill-opacity='0.05'%3E%3Ccircle cx='30' cy='34' r='8'/%3E%3Ccircle cx='18' cy='22' r='3.5'/%3E%3Ccircle cx='30' cy='18' r='3.5'/%3E%3Ccircle cx='42' cy='22' r='3.5'/%3E%3C/g%3E%3C/svg%3E\")",
       },
     },
   },

@@ -2,8 +2,8 @@
 <g transform="translate(4 4)">
   <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
-  <stop offset="0" stop-color="#2a6a40" />
-  <stop offset="1" stop-color="#13301f" />
+  <stop offset="0" stop-color="#2d4771" />
+  <stop offset="1" stop-color="#111d33" />
   </linearGradient>
   <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
   <stop offset="0" stop-color="#f0d78f" />
@@ -31,18 +31,18 @@
   <g>
   <ellipse cx="26" cy="37.5" rx="2.7" ry="3.1" fill="#c9a24a" />
   <ellipse cx="38" cy="37.5" rx="2.7" ry="3.1" fill="#c9a24a" />
-  <ellipse cx="26" cy="37.6" rx="0.95" ry="2.5" fill="#13301f" />
-  <ellipse cx="38" cy="37.6" rx="0.95" ry="2.5" fill="#13301f" />
+  <ellipse cx="26" cy="37.6" rx="0.95" ry="2.5" fill="#111d33" />
+  <ellipse cx="38" cy="37.6" rx="0.95" ry="2.5" fill="#111d33" />
   </g>
   <path d="M32 43.3 29.9 41.3h4.2Z" fill="#c9705e" />
   <path
   d="M32 43.3v1.2M32 44.5c-1.3 1.3-2.9 1.1-3.7 0M32 44.5c1.3 1.3 2.9 1.1 3.7 0"
   fill="none"
-  stroke="#235c35"
+  stroke="#23385b"
   stroke-width="1.15"
   stroke-linecap="round"
   />
-  <g stroke="#235c35" stroke-width="0.8" stroke-linecap="round" opacity="0.45">
+  <g stroke="#23385b" stroke-width="0.8" stroke-linecap="round" opacity="0.45">
   <path d="M24.8 43 19.6 42.4M24.8 44.6 20 46" />
   <path d="M39.2 43 44.4 42.4M39.2 44.6 44 46" />
   </g>
@@ -55,6 +55,6 @@
   </g>
   <circle cx="32" cy="20.7" r="1" fill="#8e1c2b" />
 </g>
-  <text x="80" y="40" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="32" font-weight="800" letter-spacing="-0.5" fill="#1f4a2d">Elight</text>
+  <text x="80" y="40" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="32" font-weight="800" letter-spacing="-0.5" fill="#1a2b47">Elight</text>
   <text x="81" y="60" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="3.4" fill="#9a7425">KITTEN EMPIRE</text>
 </svg>

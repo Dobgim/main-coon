@@ -202,7 +202,7 @@ export default function Header() {
                   onClick={() => setMenuOpen(false)}
                   aria-label="Close menu"
                   className="inline-flex h-10 w-10 items-center justify-center rounded-full transition hover:bg-forest-100"
-                  style={{ color: '#1b3a2b' }}
+                  style={{ color: '#1a2b47' }}
                 >
                   <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
                     <path d="M15 5L5 15M5 5l10 10" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
@@ -224,8 +224,8 @@ export default function Header() {
                     tabIndex={menuOpen ? 0 : -1}
                     className="flex items-center justify-between rounded-2xl px-4 py-3.5 text-[15px] font-semibold"
                     style={({ isActive }) => ({
-                      color: isActive ? '#e2620f' : '#14331f',
-                      backgroundColor: isActive ? '#e8f0e8' : 'transparent',
+                      color: isActive ? '#e2620f' : '#1a2b47',
+                      backgroundColor: isActive ? '#e2e9f3' : 'transparent',
                     })}
                   >
                     <span>{link.label}</span>

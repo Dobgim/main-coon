@@ -79,7 +79,7 @@ export default function ChristmasWelcome() {
 
   return createPortal(
     <div className="xmas-welcome fixed inset-0 z-[9995] flex items-end justify-center p-0 sm:items-center sm:p-6">
-      <div className="xmas-welcome-backdrop absolute inset-0 bg-[#0c1f14]/70 backdrop-blur-[3px]" onClick={close} aria-hidden="true" />
+      <div className="xmas-welcome-backdrop absolute inset-0 bg-[#0b1424]/70 backdrop-blur-[3px]" onClick={close} aria-hidden="true" />
 
       <div
         role="dialog"
@@ -100,7 +100,7 @@ export default function ChristmasWelcome() {
 
         <div className="grid sm:grid-cols-[42%_1fr]">
           {/* Tree panel */}
-          <div className="relative flex items-end justify-center overflow-hidden bg-gradient-to-b from-[#13301f] to-[#0e2518] px-6 pb-0 pt-8 sm:pt-12">
+          <div className="relative flex items-end justify-center overflow-hidden bg-gradient-to-b from-[#111d33] to-[#0c1527] px-6 pb-0 pt-8 sm:pt-12">
             <div
               className="absolute inset-0"
               aria-hidden="true"

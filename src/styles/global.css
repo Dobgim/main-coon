@@ -171,7 +171,7 @@
 .xmas-banner {
   background:
     radial-gradient(ellipse at 50% -40%, rgba(201, 162, 74, 0.22), transparent 60%),
-    linear-gradient(90deg, #13301f, #1b3d27 50%, #13301f);
+    linear-gradient(90deg, #111d33, #1a2b47 50%, #111d33);
   border-bottom: 1px solid rgba(201, 162, 74, 0.45);
 }
 

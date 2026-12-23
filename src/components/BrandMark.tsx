@@ -13,8 +13,8 @@ export default function BrandMark({ className }: { className?: string }) {
     <svg viewBox="0 0 64 64" className={className} aria-hidden="true" focusable="false">
       <defs>
         <linearGradient id={bg} x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0" stopColor="#2a6a40" />
-          <stop offset="1" stopColor="#13301f" />
+          <stop offset="0" stopColor="#2d4771" />
+          <stop offset="1" stopColor="#111d33" />
         </linearGradient>
         <linearGradient id={gold} x1="0" y1="0" x2="0" y2="1">
           <stop offset="0" stopColor="#f0d78f" />
@@ -48,8 +48,8 @@ export default function BrandMark({ className }: { className?: string }) {
       <g>
         <ellipse cx="26" cy="37.5" rx="2.7" ry="3.1" fill="#c9a24a" />
         <ellipse cx="38" cy="37.5" rx="2.7" ry="3.1" fill="#c9a24a" />
-        <ellipse cx="26" cy="37.6" rx="0.95" ry="2.5" fill="#13301f" />
-        <ellipse cx="38" cy="37.6" rx="0.95" ry="2.5" fill="#13301f" />
+        <ellipse cx="26" cy="37.6" rx="0.95" ry="2.5" fill="#111d33" />
+        <ellipse cx="38" cy="37.6" rx="0.95" ry="2.5" fill="#111d33" />
       </g>
 
       {/* Nose, mouth, whiskers */}
@@ -57,11 +57,11 @@ export default function BrandMark({ className }: { className?: string }) {
       <path
         d="M32 43.3v1.2M32 44.5c-1.3 1.3-2.9 1.1-3.7 0M32 44.5c1.3 1.3 2.9 1.1 3.7 0"
         fill="none"
-        stroke="#235c35"
+        stroke="#23385b"
         strokeWidth="1.15"
         strokeLinecap="round"
       />
-      <g stroke="#235c35" strokeWidth="0.8" strokeLinecap="round" opacity="0.45">
+      <g stroke="#23385b" strokeWidth="0.8" strokeLinecap="round" opacity="0.45">
         <path d="M24.8 43 19.6 42.4M24.8 44.6 20 46" />
         <path d="M39.2 43 44.4 42.4M39.2 44.6 44 46" />
       </g>

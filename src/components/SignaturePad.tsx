@@ -221,7 +221,7 @@ export default function SignaturePad({ name, onSign }: SignaturePadProps) {
             setAgreed(e.target.checked);
             setError('');
           }}
-          className="mt-0.5 h-4 w-4 shrink-0 accent-[#2f5d3f]"
+          className="mt-0.5 h-4 w-4 shrink-0 accent-[#23385b]"
         />
         <span className="text-xs leading-relaxed text-ink/80">
           I have read and agree to the reservation terms, health guarantee and welfare commitments

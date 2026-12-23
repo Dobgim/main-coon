@@ -108,7 +108,7 @@ export default function ContractSeal({ reference, date, className = '' }: Contra
       ))}
 
       {/* Paw emblem. */}
-      <g fill="#2f5d3f" transform="translate(100 78)">
+      <g fill="#23385b" transform="translate(100 78)">
         <ellipse cx="0" cy="6" rx="11" ry="9" />
         <ellipse cx="-11.5" cy="-6" rx="4.6" ry="6" />
         <ellipse cx="-4" cy="-10.5" rx="4.6" ry="6.4" />
@@ -136,7 +136,7 @@ export default function ContractSeal({ reference, date, className = '' }: Contra
         x="100"
         y="132"
         textAnchor="middle"
-        fill="#2f5d3f"
+        fill="#23385b"
         fontSize="11"
         fontWeight="800"
         letterSpacing="0.6"

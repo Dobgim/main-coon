@@ -15,7 +15,7 @@ interface LogoProps {
  * size and can recolour for light/dark backgrounds.
  */
 export default function Logo({ className, withText = true, variant = 'dark' }: LogoProps) {
-  const titleColor = variant === 'light' ? '#ffffff' : '#1f4a2d';
+  const titleColor = variant === 'light' ? '#ffffff' : '#1a2b47';
   const subColor = variant === 'light' ? '#e3c77d' : '#9a7425';
   return (
     <span className={`inline-flex items-center gap-3 ${className ?? ''}`}>
