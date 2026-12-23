@@ -1,4 +1,4 @@
-# SEO Growth Plan — Royal Maine Coon Kittens
+# SEO Growth Plan — Elight Kitten Empire
 
 Last updated: 2026-11-10. Work through the checklists top to bottom: the earlier items have the biggest effect.
 
@@ -62,7 +62,7 @@ Recheck these in Semrush every 2–4 weeks. Rankings usually move 2–6 weeks af
 
 A backlink is another website linking to yours. For a local business, the strongest links are listings that repeat your **exact** name, address and phone number. AI engines and Google cross-check these:
 
-> **Royal Maine Coon Kittens** · 219 S Grand Ave, Evansville, IN 47713 · (317) 225-7139 · https://royalmainecoonkiten.com
+> **Elight Kitten Empire** · 219 S Grand Ave, Evansville, IN 47713 · (317) 225-7139 · https://elightkittenempire.com
 
 Use that line character for character everywhere.
 

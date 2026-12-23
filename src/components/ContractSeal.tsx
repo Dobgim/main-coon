@@ -82,7 +82,7 @@ export default function ContractSeal({ reference, date, className = '' }: Contra
         fontFamily="Georgia, 'Times New Roman', serif"
       >
         <textPath href="#seal-arc-top" startOffset="50%" textAnchor="middle">
-          ROYAL MAINE COON KITTENS
+          ELIGHT KITTEN EMPIRE
         </textPath>
       </text>
       <text

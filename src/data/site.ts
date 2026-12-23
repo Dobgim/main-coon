@@ -7,7 +7,7 @@
  * verified details before this site is ever deployed for a live charity.
  */
 export const site = {
-  name: 'Royal Maine Coon Kittens',
+  name: 'Elight Kitten Empire',
   tagline: 'Home-raised Maine Coon Kittens',
   shortPitch: 'Gentle giants deserve gentle homes.',
   foundedYear: 2010,
@@ -15,7 +15,7 @@ export const site = {
 
   // --- SEO ---
   // Your live domain (no trailing slash). Used for canonical URLs & sitemap.
-  url: 'https://royalmainecoonkiten.com',
+  url: 'https://elightkittenempire.com',
   seoDescription:
     'Purebred, home-raised Maine Coon kittens for sale in Evansville, Indiana. Located at 219 S Grand Ave, Evansville, IN 47713. DNA health-tested, vet-checked gentle giants with in-person pickup and safe delivery to Newburgh, Henderson KY, Owensboro KY, and nationwide.',
   keywords:
@@ -115,9 +115,16 @@ export const localBusinessSchema = {
   '@type': 'PetStore',
   '@id': BUSINESS_ID,
   name: site.name,
-  alternateName: ['Royal Maine Coon Kittens Cattery', 'Royal Maine Coon Kittens Evansville', 'royalmainecoonkiten.com'],
+  alternateName: [
+    'Elight Kitten Empire Cattery',
+    'Elight Kitten Empire Evansville',
+    'elightkittenempire.com',
+    // Former name and domain, kept so search engines connect the rebrand.
+    'Royal Maine Coon Kittens',
+    'royalmainecoonkiten.com',
+  ],
   disambiguatingDescription:
-    'Royal Maine Coon Kittens (royalmainecoonkiten.com) is a Maine Coon cattery located only in Evansville, Indiana, at 219 S Grand Ave, 47713. It is a separate business from other catteries with similar names in other states.',
+    'Elight Kitten Empire (elightkittenempire.com) is a Maine Coon cattery located only in Evansville, Indiana, at 219 S Grand Ave, 47713. It was formerly known as Royal Maine Coon Kittens (royalmainecoonkiten.com) and is a separate business from other catteries with similar names in other states.',
   description: site.seoDescription,
   slogan: site.shortPitch,
   url: site.url,

@@ -16,7 +16,7 @@ export const blogPosts: BlogPost[] = [
     slug: 'how-big-do-maine-coons-get',
     title: 'How Big Do Maine Coon Cats Get? A Growth Guide',
     date: '2023-10-15',
-    author: 'Royal Maine Coon Kittens',
+    author: 'Elight Kitten Empire',
     excerpt: 'Maine Coons are known as gentle giants. Learn exactly how big you can expect your kitten to grow, when they stop growing, and how to support their healthy development.',
     content: `
       <h2>The Gentle Giants of the Cat World</h2>
@@ -39,7 +39,7 @@ export const blogPosts: BlogPost[] = [
     slug: 'maine-coon-grooming-tips',
     title: 'Essential Grooming Tips for Your Maine Coon',
     date: '2023-11-02',
-    author: 'Royal Maine Coon Kittens',
+    author: 'Elight Kitten Empire',
     excerpt: 'Their luxurious coats are beautiful, but they require maintenance. Discover the best tools and routines to keep your Maine Coon looking majestic and mat-free.',
     content: `
       <h2>Maintaining That Majestic Coat</h2>
@@ -66,7 +66,7 @@ export const blogPosts: BlogPost[] = [
     slug: 'finding-reputable-maine-coon-breeder-evansville-in',
     title: 'Finding a Reputable Maine Coon Breeder in Evansville, IN',
     date: '2024-03-12',
-    author: 'Royal Maine Coon Kittens',
+    author: 'Elight Kitten Empire',
     excerpt: 'Looking for a Maine Coon kitten in Evansville, Indiana or surrounding areas like Newburgh, Henderson KY, and Owensboro? Here is what to verify before reserving your kitten.',
     content: `
       <h2>Choosing the Right Maine Coon Cattery in Southwestern Indiana</h2>
@@ -98,7 +98,7 @@ export const blogPosts: BlogPost[] = [
     slug: 'maine-coon-kitten-adoption-care-guide-indiana',
     title: 'Maine Coon Kitten Care Guide for Evansville, IN',
     date: '2024-05-18',
-    author: 'Royal Maine Coon Kittens',
+    author: 'Elight Kitten Empire',
     excerpt: 'A complete guide for Indiana and Kentucky families welcoming a Maine Coon kitten. Learn about climate care, local veterinary readiness, and nutritional needs.',
     content: `
       <h2>Welcoming a Maine Coon to Your Midwest Home</h2>
@@ -128,7 +128,7 @@ export const blogPosts: BlogPost[] = [
     slug: 'how-much-does-a-maine-coon-kitten-cost',
     title: 'How Much Does a Maine Coon Kitten Cost? 2026 Price Guide',
     date: '2026-11-10',
-    author: 'Royal Maine Coon Kittens',
+    author: 'Elight Kitten Empire',
     excerpt: 'A pet-quality Maine Coon kitten from a reputable US breeder usually costs about $1,000 to $2,500. Here is what drives the price, what is included, and how to avoid scams.',
     content: `
       <h2>The short answer</h2>
@@ -164,7 +164,7 @@ export const blogPosts: BlogPost[] = [
     slug: 'male-vs-female-maine-coon',
     title: 'Male vs Female Maine Coon: Which Should You Choose?',
     date: '2026-11-10',
-    author: 'Royal Maine Coon Kittens',
+    author: 'Elight Kitten Empire',
     excerpt: 'Male Maine Coons are bigger and often described as goofier; females are smaller and often more independent. Here is how size, temperament and cost compare.',
     content: `
       <h2>The short answer</h2>
@@ -194,7 +194,7 @@ export const blogPosts: BlogPost[] = [
     slug: 'how-to-tell-if-a-kitten-is-a-purebred-maine-coon',
     title: 'How to Tell if a Kitten Is a Purebred Maine Coon',
     date: '2026-11-10',
-    author: 'Royal Maine Coon Kittens',
+    author: 'Elight Kitten Empire',
     excerpt: 'Looks alone cannot prove a kitten is a purebred Maine Coon. Registration papers, the parents, and health testing can. Here is what to check before you buy.',
     content: `
       <h2>The short answer</h2>
@@ -234,7 +234,7 @@ export const blogPosts: BlogPost[] = [
     slug: 'are-maine-coons-hypoallergenic',
     title: 'Are Maine Coons Hypoallergenic? Shedding & Allergy Guide',
     date: '2026-11-10',
-    author: 'Royal Maine Coon Kittens',
+    author: 'Elight Kitten Empire',
     excerpt: 'No, Maine Coons are not hypoallergenic, and no cat breed is. Learn why, how much they shed, and what helps people with mild cat allergies.',
     content: `
       <h2>The short answer</h2>
@@ -291,7 +291,7 @@ export const blogPosts: BlogPost[] = [
     slug: 'are-maine-coons-good-family-pets',
     title: 'Are Maine Coons Good Family Pets? Kids, Dogs and Other Cats',
     date: '2026-11-10',
-    author: 'Royal Maine Coon Kittens',
+    author: 'Elight Kitten Empire',
     excerpt: 'Maine Coons are among the best cat breeds for families: gentle, sociable and patient with children and cat-friendly dogs. Here is what to expect.',
     content: `
       <h2>The short answer</h2>
@@ -322,7 +322,7 @@ export const blogPosts: BlogPost[] = [
     slug: 'maine-coon-kitten-checklist',
     title: 'Maine Coon Kitten Checklist: What to Buy Before Pickup',
     date: '2026-11-10',
-    author: 'Royal Maine Coon Kittens',
+    author: 'Elight Kitten Empire',
     excerpt: 'Everything to have ready before your Maine Coon kitten comes home, sized for a cat that may reach 20 pounds, plus a first-week plan.',
     content: `
       <h2>Before your kitten comes home</h2>

@@ -52,7 +52,7 @@ export default function AdoptionContract({
   };
 
   const handleCopy = () => {
-    const text = `Royal Maine Coon Kittens - Adoption Contract #${contractNumber} for ${customerName}\nTotal: ${fmtMoney(total)}\nWebsite: ${site.url}`;
+    const text = `Elight Kitten Empire - Adoption Contract #${contractNumber} for ${customerName}\nTotal: ${fmtMoney(total)}\nWebsite: ${site.url}`;
     navigator.clipboard.writeText(text);
     setCopied(true);
     setTimeout(() => setCopied(false), 2000);

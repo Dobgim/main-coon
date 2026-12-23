@@ -34,7 +34,7 @@ function inline(text) {
   s = s.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (m, label, url) => {
     const href = safeUrl(url.replace(/&amp;/g, '&'));
     if (!href) return label;
-    const external = /^https?:\/\//i.test(href) && !/royalmainecoonkiten\.com/i.test(href);
+    const external = /^https?:\/\//i.test(href) && !/(elightkittenempire|royalmainecoonkiten)\.com/i.test(href);
     return `<a href="${escapeHtml(href)}"${external ? ' target="_blank" rel="noopener"' : ''}>${label}</a>`;
   });
   s = s.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');

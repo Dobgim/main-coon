@@ -9,7 +9,7 @@
  * Required environment variables (set in the Vercel dashboard):
  *   RESEND_API_KEY  — from https://resend.com/api-keys
  *   ORDER_TO_EMAIL  — inbox that receives notifications
- *   ORDER_FROM_EMAIL — verified sender, e.g. "Royal Maine Coon <orders@yourdomain.com>"
+ *   ORDER_FROM_EMAIL — verified sender, e.g. "Elight Kitten Empire <orders@yourdomain.com>"
  */
 export const config = { runtime: 'edge' };
 

@@ -69,7 +69,7 @@ export default function Header() {
         </a>
 
         <div className="container-page flex h-16 items-center justify-between gap-4 md:h-20">
-          <Link to="/" aria-label="Royal Maine Coon Kittens home" className="shrink-0">
+          <Link to="/" aria-label="Elight Kitten Empire home" className="shrink-0">
             <Logo />
           </Link>
 

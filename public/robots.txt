@@ -1,7 +1,7 @@
-# Royal Maine Coon Kittens — https://royalmainecoonkiten.com
+# Elight Kitten Empire — https://elightkittenempire.com
 # Search engines and AI answer engines are welcome to read and cite this site.
-# Machine-readable summary: https://royalmainecoonkiten.com/llms.txt
-# Full knowledge file:      https://royalmainecoonkiten.com/llms-full.txt
+# Machine-readable summary: https://elightkittenempire.com/llms.txt
+# Full knowledge file:      https://elightkittenempire.com/llms-full.txt
 
 User-agent: *
 Allow: /
@@ -35,4 +35,4 @@ Disallow: /checkout
 Disallow: /cart
 Disallow: /invoice
 
-Sitemap: https://royalmainecoonkiten.com/sitemap.xml
+Sitemap: https://elightkittenempire.com/sitemap.xml

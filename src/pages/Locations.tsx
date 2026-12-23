@@ -14,7 +14,7 @@ export default function Locations() {
     {
       '@context': 'https://schema.org',
       '@type': 'ItemList',
-      name: 'Areas served by Royal Maine Coon Kittens',
+      name: 'Areas served by Elight Kitten Empire',
       itemListElement: locations.map((l, i) => ({
         '@type': 'ListItem',
         position: i + 1,

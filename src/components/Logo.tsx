@@ -1,68 +1,43 @@
 import { CHRISTMAS } from '@/lib/holiday';
 import { HollySprig } from './christmas/Botanicals';
+import BrandMark from './BrandMark';
 
 interface LogoProps {
   className?: string;
-  /** When false, only the cat-badge mark is rendered (no wordmark). */
+  /** When false, only the crowned-kitten mark is rendered (no wordmark). */
   withText?: boolean;
   /** Use light colours for placement on dark backgrounds (e.g. the footer). */
   variant?: 'dark' | 'light';
 }
 
 /**
- * Original, custom-drawn Maine Coon badge + wordmark. Inline SVG so it stays
- * crisp at any size and can recolour for light/dark backgrounds.
+ * Elight Kitten Empire badge + wordmark. Inline SVG so it stays crisp at any
+ * size and can recolour for light/dark backgrounds.
  */
 export default function Logo({ className, withText = true, variant = 'dark' }: LogoProps) {
-  const titleColor = variant === 'light' ? '#ffffff' : '#235c35';
+  const titleColor = variant === 'light' ? '#ffffff' : '#1f4a2d';
+  const subColor = variant === 'light' ? '#e3c77d' : '#9a7425';
   return (
     <span className={`inline-flex items-center gap-3 ${className ?? ''}`}>
       <span className="relative shrink-0">
-      {CHRISTMAS && (
-        <HollySprig className="pointer-events-none absolute -right-2.5 -top-2.5 z-10 h-5 w-7 drop-shadow-sm" />
-      )}
-      <svg
-        viewBox="0 0 64 64"
-        className="h-10 w-10 shrink-0"
-        aria-hidden="true"
-        focusable="false"
-      >
-        <defs>
-          <linearGradient id="logo-badge" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0" stopColor="#5aae6a" />
-            <stop offset="1" stopColor="#2a7440" />
-          </linearGradient>
-        </defs>
-        <rect width="64" height="64" rx="16" fill="url(#logo-badge)" />
-        <g fill="#faf7f1">
-          <path d="M16 20l3-7 7 5z" />
-          <path d="M48 20l-3-7-7 5z" />
-          <path d="M32 18c-9 0-15 6-15 15 0 9 6 16 15 16s15-7 15-16c0-9-6-15-15-15z" />
-        </g>
-        <g fill="#2a7440">
-          <ellipse cx="26" cy="31" rx="2.6" ry="3.4" />
-          <ellipse cx="38" cy="31" rx="2.6" ry="3.4" />
-        </g>
-        <path d="M32 36l-2.4 2.4h4.8z" fill="#f25c0a" />
-        <path
-          d="M32 39c-2 2-4 1.5-5 0M32 39c2 2 4 1.5 5 0"
-          fill="none"
-          stroke="#2a7440"
-          strokeWidth="1.4"
-          strokeLinecap="round"
-        />
-      </svg>
+        {CHRISTMAS && (
+          <HollySprig className="pointer-events-none absolute -right-2.5 -top-2.5 z-10 h-5 w-7 drop-shadow-sm" />
+        )}
+        <BrandMark className="h-10 w-10 shrink-0 drop-shadow-sm" />
       </span>
       {withText && (
         <span className="flex flex-col leading-none">
           <span
-            className="font-heading text-lg font-extrabold tracking-tight"
+            className="font-heading text-[1.35rem] font-extrabold tracking-tight"
             style={{ color: titleColor }}
           >
-            Royal Maine Coon
+            Elight
           </span>
-          <span className="font-heading text-xs font-semibold tracking-[0.25em] text-ember">
-            KITTENS
+          <span
+            className="mt-1 font-heading text-[10px] font-semibold tracking-[0.28em]"
+            style={{ color: subColor }}
+          >
+            KITTEN EMPIRE
           </span>
         </span>
       )}

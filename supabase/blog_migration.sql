@@ -12,7 +12,7 @@ create table if not exists public.blog_posts (
   content       text not null default '',          -- Markdown
   image         text not null default '',          -- cover image URL
   image_alt     text not null default '',
-  author        text not null default 'Royal Maine Coon Kittens',
+  author        text not null default 'Elight Kitten Empire',
   published     boolean not null default false,
   published_at  date not null default current_date,
   created_at    timestamptz not null default now(),

@@ -183,7 +183,7 @@ export default function BlogForm() {
             <Field label="Title" hint="Lead with what people search, e.g. “Maine Coon Kitten Prices in Indiana (2026)”">
               <input className="input" value={form.title} onChange={(e) => onTitle(e.target.value)} placeholder="Post title" />
             </Field>
-            <Field label="URL" hint={slugProblem || `royalmainecoonkiten.com/blog/${form.slug || '…'}`}>
+            <Field label="URL" hint={slugProblem || `elightkittenempire.com/blog/${form.slug || '…'}`}>
               <input
                 className="input"
                 value={form.slug}
@@ -304,7 +304,7 @@ export default function BlogForm() {
           <section className="card p-6">
             <h2 className="text-lg font-extrabold text-forest-800">Google preview</h2>
             <div className="mt-3 rounded-xl border border-sand bg-white p-4">
-              <p className="truncate text-xs text-emerald-700">royalmainecoonkiten.com › blog › {form.slug || '…'}</p>
+              <p className="truncate text-xs text-emerald-700">elightkittenempire.com › blog › {form.slug || '…'}</p>
               <p className="mt-1 text-[1.05rem] font-medium leading-snug text-[#1a0dab]">{seoTitle}</p>
               <p className="mt-1 text-sm leading-snug text-[#4d5156]">{seoDescription}</p>
             </div>

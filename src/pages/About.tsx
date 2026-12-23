@@ -114,7 +114,7 @@ export default function About() {
           <div className="overflow-hidden rounded-[2.5rem] shadow-lift ring-1 ring-black/5">
             <img
               src="https://images.unsplash.com/photo-1596854407944-bf87f6fdd49e?auto=format&fit=crop&w=900&q=70"
-              alt="Maine Coon cat at Royal Maine Coon Kittens, a breeder in Evansville, Indiana"
+              alt="Maine Coon cat at Elight Kitten Empire, a breeder in Evansville, Indiana"
               loading="lazy"
               className="h-full w-full object-cover"
             />

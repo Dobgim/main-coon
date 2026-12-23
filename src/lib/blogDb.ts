@@ -39,7 +39,7 @@ export const emptyBlogInput = (): BlogInput => ({
   content: '',
   image: '',
   imageAlt: '',
-  author: 'Royal Maine Coon Kittens',
+  author: 'Elight Kitten Empire',
   published: false,
   publishedAt: new Date().toISOString().slice(0, 10),
 });
@@ -64,7 +64,7 @@ const inputToRow = (p: BlogInput) => ({
   content: p.content,
   image: p.image.trim(),
   image_alt: p.imageAlt.trim(),
-  author: p.author.trim() || 'Royal Maine Coon Kittens',
+  author: p.author.trim() || 'Elight Kitten Empire',
   published: p.published,
   published_at: p.publishedAt,
 });

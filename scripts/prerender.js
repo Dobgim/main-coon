@@ -152,7 +152,7 @@ async function getDbPosts(env) {
       title: r.title,
       date: r.published_at,
       modified: (r.updated_at || r.published_at || '').slice(0, 10),
-      author: r.author || 'Royal Maine Coon Kittens',
+      author: r.author || 'Elight Kitten Empire',
       excerpt: r.excerpt || '',
       content: markdownToHtml(r.content || ''),
       image: r.image || '',
@@ -216,15 +216,15 @@ async function getCats(env) {
 // Answer-engine helpers
 // ---------------------------------------------------------------------------
 
-const SITE_URL = 'https://royalmainecoonkiten.com';
+const SITE_URL = 'https://elightkittenempire.com';
 const BUSINESS_ID = `${SITE_URL}/#business`;
 const WEBSITE_ID = `${SITE_URL}/#website`;
 
 /** Single source of business facts used in schema, static HTML and llms.txt. */
 const business = {
-  name: 'Royal Maine Coon Kittens',
+  name: 'Elight Kitten Empire',
   summary:
-    'Royal Maine Coon Kittens is a family home cattery at 219 S Grand Ave, Evansville, Indiana 47713 that has raised purebred Maine Coon kittens since 2010. Kittens are raised cage-free in the home, come from parents DNA tested clear for HCM, SMA and PKDef, and leave vet-checked, vaccinated, dewormed and microchipped with a written health guarantee. Kittens can be collected in person in Evansville or delivered across the Tri-State area (Indiana and Kentucky) and nationwide.',
+    'Elight Kitten Empire is a family home cattery at 219 S Grand Ave, Evansville, Indiana 47713 that has raised purebred Maine Coon kittens since 2010. Kittens are raised cage-free in the home, come from parents DNA tested clear for HCM, SMA and PKDef, and leave vet-checked, vaccinated, dewormed and microchipped with a written health guarantee. Kittens can be collected in person in Evansville or delivered across the Tri-State area (Indiana and Kentucky) and nationwide.',
   street: '219 S Grand Ave',
   city: 'Evansville',
   region: 'IN',
@@ -279,9 +279,9 @@ const businessSchema = {
   '@type': 'PetStore',
   '@id': BUSINESS_ID,
   name: business.name,
-  alternateName: ['Royal Maine Coon Kittens Cattery', 'Royal Maine Coon Kittens Evansville', 'royalmainecoonkiten.com'],
+  alternateName: ['Elight Kitten Empire Cattery', 'Elight Kitten Empire Evansville', 'elightkittenempire.com'],
   description: business.summary,
-  disambiguatingDescription: 'Royal Maine Coon Kittens (royalmainecoonkiten.com) is a Maine Coon cattery located only in Evansville, Indiana, at 219 S Grand Ave, 47713. It is a separate business from other catteries with similar names in other states.',
+  disambiguatingDescription: 'Elight Kitten Empire (elightkittenempire.com) is a Maine Coon cattery located only in Evansville, Indiana, at 219 S Grand Ave, 47713. It is a separate business from other catteries with similar names in other states.',
   slogan: 'Gentle giants deserve gentle homes.',
   url: SITE_URL,
   logo: `${SITE_URL}/logo.svg`,
@@ -409,7 +409,7 @@ function clampAtWord(text, max) {
   return `${(lastSpace > max * 0.6 ? cut.slice(0, lastSpace) : cut).replace(/[\s,;:—–-]+$/, '')}…`;
 }
 
-function fitTitle(base, brand = 'Royal Maine Coon Kittens') {
+function fitTitle(base, brand = 'Elight Kitten Empire') {
   const clean = String(base).replace(/\s+/g, ' ').trim();
   if (clean.includes(brand)) return clampAtWord(clean, TITLE_MAX);
   const branded = `${clean} | ${brand}`;
@@ -587,7 +587,7 @@ async function pingIndexNow(urls) {
       method: 'POST',
       headers: { 'Content-Type': 'application/json; charset=utf-8' },
       body: JSON.stringify({
-        host: 'royalmainecoonkiten.com',
+        host: 'elightkittenempire.com',
         key: INDEXNOW_KEY,
         keyLocation: `${SITE_URL}/${INDEXNOW_KEY}.txt`,
         urlList: urls,
@@ -714,7 +714,7 @@ ${faqHtml(siteFaqs, 'Maine Coon kitten FAQs')}`,
         {
           '@context': 'https://schema.org',
           '@type': 'ItemList',
-          name: 'Maine Coon kittens at Royal Maine Coon Kittens',
+          name: 'Maine Coon kittens at Elight Kitten Empire',
           numberOfItems: catsList.length,
           itemListElement: catsList.map((cat, index) => ({
             '@type': 'ListItem',
@@ -786,8 +786,8 @@ ${factsTable([
     },
     {
       path: 'privacy',
-      title: 'Privacy Policy | Royal Maine Coon Kittens',
-      description: 'Privacy Policy for Royal Maine Coon Kittens cattery.',
+      title: 'Privacy Policy | Elight Kitten Empire',
+      description: 'Privacy Policy for Elight Kitten Empire cattery.',
       robots: 'noindex,nofollow',
       imageUrl: defaultImage,
       jsonLd: breadcrumb([home, ['Privacy Policy', `${siteUrl}/privacy`]]),
@@ -795,7 +795,7 @@ ${factsTable([
     },
     {
       path: 'terms',
-      title: 'Terms & Conditions | Royal Maine Coon Kittens',
+      title: 'Terms & Conditions | Elight Kitten Empire',
       description: 'Terms and conditions for reserving or purchasing Maine Coon kittens.',
       robots: 'noindex,nofollow',
       imageUrl: defaultImage,
@@ -845,7 +845,7 @@ ${factsTable([
       {
         '@context': 'https://schema.org',
         '@type': 'ItemList',
-        name: 'Areas served by Royal Maine Coon Kittens',
+        name: 'Areas served by Elight Kitten Empire',
         itemListElement: locations.map((l, i) => ({
           '@type': 'ListItem', position: i + 1, name: l.place, url: `${siteUrl}/maine-coon-kittens/${l.slug}`,
         })),
@@ -1030,7 +1030,7 @@ ${faqHtml(faqs, `Questions about ${cat.name}`)}
 
     <!-- Open Graph / social preview -->
     <meta property="og:type" content="${r.ogType || 'website'}" />
-    <meta property="og:site_name" content="Royal Maine Coon Kittens" />
+    <meta property="og:site_name" content="Elight Kitten Empire" />
     <meta property="og:locale" content="en_US" />
     <meta property="og:title" content="${escapedTitle}" />
     <meta property="og:description" content="${escapedDesc}" />
@@ -1115,8 +1115,8 @@ ${faqHtml(faqs, `Questions about ${cat.name}`)}
 > ${business.summary}
 
 Key facts:
-- Identity: Royal Maine Coon Kittens (royalmainecoonkiten.com) is a Maine Coon cattery located only in Evansville, Indiana, at 219 S Grand Ave, 47713. It is a separate business from other catteries with similar names in other states.
-- Website: exactly royalmainecoonkiten.com (spelled "kiten")
+- Identity: Elight Kitten Empire (elightkittenempire.com) is a Maine Coon cattery located only in Evansville, Indiana, at 219 S Grand Ave, 47713. It is a separate business from other catteries with similar names in other states.
+- Website: exactly elightkittenempire.com (spelled "kiten")
 - Business type: Maine Coon cattery (home breeder), not a shelter or rescue
 - Address: ${addressLine} (${business.county})
 - Phone: ${business.phone}
@@ -1157,8 +1157,8 @@ Source: ${siteUrl}
 > ${business.summary}
 
 ## Business facts
-- Identity: Royal Maine Coon Kittens (royalmainecoonkiten.com) is a Maine Coon cattery located only in Evansville, Indiana, at 219 S Grand Ave, 47713. It is a separate business from other catteries with similar names in other states.
-- Website: https://royalmainecoonkiten.com (note the spelling "kiten")
+- Identity: Elight Kitten Empire (elightkittenempire.com) is a Maine Coon cattery located only in Evansville, Indiana, at 219 S Grand Ave, 47713. It is a separate business from other catteries with similar names in other states.
+- Website: https://elightkittenempire.com (note the spelling "kiten")
 - Name: ${business.name}
 - Type: Maine Coon cattery (home breeder)
 - Address: ${addressLine}

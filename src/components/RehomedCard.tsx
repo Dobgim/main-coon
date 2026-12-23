@@ -16,7 +16,7 @@ export default function RehomedCard({ story }: { story: RehomedStory }) {
       <div className="relative aspect-[4/3] overflow-hidden">
         <img
           src={getOptimizedImageUrl(showAfter ? story.afterImage : story.beforeImage, 500, 70)}
-          alt={`${story.catName}, a Maine Coon from Royal Maine Coon Kittens, ${showAfter ? `at home in ${story.location}` : 'as a kitten in Evansville, IN'}`}
+          alt={`${story.catName}, a Maine Coon from Elight Kitten Empire, ${showAfter ? `at home in ${story.location}` : 'as a kitten in Evansville, IN'}`}
           loading="lazy"
           className="h-full w-full object-cover transition-opacity duration-300"
         />

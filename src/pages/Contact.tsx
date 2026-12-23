@@ -20,7 +20,7 @@ export default function Contact() {
     '@context': 'https://schema.org',
     '@type': 'ContactPage',
     name: `Contact Us | ${site.name}`,
-    description: 'Get in touch with Royal Maine Coon Kittens at 219 S Grand Ave, Evansville, IN 47713. Schedule an in-person cattery visit, reserve a kitten, or arrange Tri-State and nationwide delivery.',
+    description: 'Get in touch with Elight Kitten Empire at 219 S Grand Ave, Evansville, IN 47713. Schedule an in-person cattery visit, reserve a kitten, or arrange Tri-State and nationwide delivery.',
     url: `${site.url}/contact`,
     mainEntity: {
       '@type': ['PetStore', 'AnimalShelter'],
