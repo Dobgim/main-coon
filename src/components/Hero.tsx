@@ -1,10 +1,9 @@
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { ArrowRightIcon, HeartIcon, StarIcon } from './Icons';
-import { CHRISTMAS } from '@/lib/holiday';
-import { HangingOrnaments } from './christmas/Ornaments';
 import CountUp from './motion/CountUp';
 import Marquee from './motion/Marquee';
+import HeroBackdrop from './HeroBackdrop';
 
 /** Small round kitten photos for the "trusted by families" row. */
 const avatars = [
@@ -43,41 +42,12 @@ function Crown({ className }: { className?: string }) {
   );
 }
 
-/** Centred, text-led homepage hero on a clean navy background. */
+/** Centred homepage hero over a sliding background of kitten photos. */
 export default function Hero() {
   return (
     <section className="relative isolate overflow-hidden bg-forest-900 text-white">
-      {/* Soft gold light from above on deep navy */}
-      <div
-        className="absolute inset-0 -z-10"
-        aria-hidden="true"
-        style={{
-          background:
-            'radial-gradient(ellipse 55% 60% at 50% -5%, rgba(201,162,74,0.24), transparent 70%), linear-gradient(180deg, #111d33 0%, #1a2b47 60%, #111d33 100%)',
-        }}
-      />
-      {/* Fine grid texture, fading out towards the edges */}
-      <div
-        className="absolute inset-0 -z-10 opacity-[0.07]"
-        aria-hidden="true"
-        style={{
-          backgroundImage:
-            'linear-gradient(#fff 1px, transparent 1px), linear-gradient(90deg, #fff 1px, transparent 1px)',
-          backgroundSize: '56px 56px',
-          maskImage: 'radial-gradient(ellipse 70% 60% at 50% 40%, #000 30%, transparent 75%)',
-          WebkitMaskImage: 'radial-gradient(ellipse 70% 60% at 50% 40%, #000 30%, transparent 75%)',
-        }}
-      />
-
-      {CHRISTMAS && (
-        <>
-          <HangingOrnaments className="pointer-events-none absolute left-2 top-0 hidden w-32 opacity-90 md:block lg:left-12 lg:w-44" />
-          <HangingOrnaments
-            className="pointer-events-none absolute right-2 top-0 hidden w-32 opacity-90 md:block lg:right-12 lg:w-44"
-            style={{ transform: 'scaleX(-1)' }}
-          />
-        </>
-      )}
+      {/* Sliding background of our own kitten photos */}
+      <HeroBackdrop slot="home" />
 
       <div className="container-page flex flex-col items-center pb-16 pt-14 text-center sm:pt-20 lg:pb-24 lg:pt-28">
         <motion.span

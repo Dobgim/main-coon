@@ -1,5 +1,3 @@
-import { CHRISTMAS } from '@/lib/holiday';
-import { HollySprig } from './christmas/Botanicals';
 import BrandMark from './BrandMark';
 
 interface LogoProps {
@@ -20,9 +18,6 @@ export default function Logo({ className, withText = true, variant = 'dark' }: L
   return (
     <span className={`inline-flex items-center gap-3 ${className ?? ''}`}>
       <span className="relative shrink-0">
-        {CHRISTMAS && (
-          <HollySprig className="pointer-events-none absolute -right-2.5 -top-2.5 z-10 h-5 w-7 drop-shadow-sm" />
-        )}
         <BrandMark className="h-10 w-10 shrink-0 drop-shadow-sm" />
       </span>
       {withText && (

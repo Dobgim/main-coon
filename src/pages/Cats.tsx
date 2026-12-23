@@ -84,6 +84,7 @@ export default function Cats() {
         jsonLd={itemListSchema ? [itemListSchema, breadcrumbJsonLd] : breadcrumbJsonLd}
       />
       <PageHero
+        slides="cats"
         title="Maine Coon Kittens for Sale in the USA"
         subtitle="Browse kittens raised at our Evansville, Indiana cattery, with photos, prices, and health details. Choose local pickup or ask about pet courier or flight nanny delivery across the United States."
         image={heroImg}

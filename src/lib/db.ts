@@ -166,7 +166,25 @@ export const slugify = (value: string): string =>
  * Fetch published cats for the public site. If Supabase is unreachable we fall
  * back to the bundled demo data so the site is never blank.
  */
-export async function fetchPublicCats(): Promise<Cat[]> {
+// Several components ask for the public list at once (page content and the
+// hero backdrop), so share one request and reuse the result briefly.
+const PUBLIC_CATS_TTL = 60_000;
+let publicCatsCache: { at: number; promise: Promise<Cat[]> } | null = null;
+
+export function fetchPublicCats(): Promise<Cat[]> {
+  if (publicCatsCache && Date.now() - publicCatsCache.at < PUBLIC_CATS_TTL) {
+    return publicCatsCache.promise;
+  }
+  const promise = loadPublicCats();
+  publicCatsCache = { at: Date.now(), promise };
+  // A failed or empty load should not be reused.
+  promise.then((cats) => {
+    if (!cats.length && publicCatsCache?.promise === promise) publicCatsCache = null;
+  });
+  return promise;
+}
+
+async function loadPublicCats(): Promise<Cat[]> {
   const { data, error } = await supabase
     .from('cats')
     .select('*')

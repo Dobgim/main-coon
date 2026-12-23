@@ -72,6 +72,7 @@ export default function Contact() {
         jsonLd={[contactPageSchema, breadcrumbJsonLd]}
       />
       <PageHero
+        slides="contact"
         title="Contact Our Evansville Cattery"
         subtitle="Located at 219 S Grand Ave, Evansville, IN 47713. We're here to answer questions about kitten reservations, in-person pickups, and delivery options."
         image={heroImg}

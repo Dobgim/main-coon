@@ -102,6 +102,7 @@ export default function About() {
         jsonLd={[aboutPageSchema, breadcrumbJsonLd]}
       />
       <PageHero
+        slides="about"
         title={`About ${site.name}`}
         subtitle="A passionate home cattery at 219 S Grand Ave, Evansville, IN raising healthy, well-socialised Maine Coon kittens for Indiana, Kentucky, and US families."
         image={heroImg}

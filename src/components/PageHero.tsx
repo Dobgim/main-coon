@@ -1,8 +1,7 @@
 import type { ReactNode } from 'react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
-import { CHRISTMAS } from '@/lib/holiday';
-import { HangingOrnaments } from './christmas/Ornaments';
+import HeroBackdrop, { type BackdropSlot } from './HeroBackdrop';
 
 interface Props {
   title: string;
@@ -10,13 +9,16 @@ interface Props {
   image?: string;
   children?: ReactNode;
   breadcrumb?: string;
+  /** Show a sliding background of this page's own kitten photos instead of `image`. */
+  slides?: BackdropSlot;
 }
 
 /** Reusable inner-page banner with a soft overlay and animated heading. */
-export default function PageHero({ title, subtitle, image, children, breadcrumb }: Props) {
+export default function PageHero({ title, subtitle, image, children, breadcrumb, slides }: Props) {
   return (
     <section className="relative isolate overflow-hidden bg-forest-900 text-white">
-      {image && (
+      {slides && <HeroBackdrop slot={slides} />}
+      {!slides && image && (
         <img
           src={image}
           alt=""
@@ -25,17 +27,15 @@ export default function PageHero({ title, subtitle, image, children, breadcrumb 
           className="absolute inset-0 h-full w-full object-cover opacity-30"
         />
       )}
-      <div className="absolute inset-0 bg-gradient-to-b from-forest-900/75 via-forest-800/80 to-forest-900/95" />
-      <div
-        className="absolute inset-0"
-        aria-hidden="true"
-        style={{ background: 'radial-gradient(ellipse 55% 70% at 85% 0%, rgba(201,162,74,0.22), transparent 70%)' }}
-      />
-      {CHRISTMAS && (
-        <HangingOrnaments
-          className="pointer-events-none absolute right-3 top-0 w-24 opacity-90 sm:right-8 sm:w-36 lg:right-16 lg:w-48"
-          style={{ transform: 'scaleX(-1)' }}
-        />
+      {!slides && (
+        <>
+          <div className="absolute inset-0 bg-gradient-to-b from-forest-900/75 via-forest-800/80 to-forest-900/95" />
+          <div
+            className="absolute inset-0"
+            aria-hidden="true"
+            style={{ background: 'radial-gradient(ellipse 55% 70% at 85% 0%, rgba(201,162,74,0.22), transparent 70%)' }}
+          />
+        </>
       )}
       <div className="container-page relative py-16 sm:py-20 md:py-24">
         <motion.nav

@@ -58,6 +58,7 @@ export default function Rehomed() {
         jsonLd={breadcrumbJsonLd}
       />
       <PageHero
+        slides="rehomed"
         title="Evansville & Tri-State Adoption Stories"
         subtitle="Meet the gentle giants adopted from our Evansville cattery at 219 S Grand Ave and thriving in homes across Indiana, Kentucky, and the nation."
         image={heroImg}

@@ -1,7 +1,5 @@
 import { Link } from 'react-router-dom';
 import Logo from './Logo';
-import { CHRISTMAS } from '@/lib/holiday';
-import { Garland } from './christmas/Ornaments';
 import locations from '@/data/locations.json';
 import NewsletterSignup from './NewsletterSignup';
 import {
@@ -28,7 +26,6 @@ const quickLinks = [
 export default function Footer() {
   return (
     <footer className="relative mt-20 bg-forest-800 text-cream/90">
-      {CHRISTMAS && <Garland className="pointer-events-none absolute inset-x-0 -top-[38px] block drop-shadow-sm" />}
       <div className="container-page grid gap-10 py-14 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
         {/* Brand + social */}
         <div>

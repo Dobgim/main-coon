@@ -71,6 +71,7 @@ export default function Blog() {
         jsonLd={[blogPageSchema, breadcrumbJsonLd]}
       />
       <PageHero
+        slides="blog"
         title="Maine Coon Blog & Guides"
         subtitle="Breeder advice, grooming guides, and essential kitten tips from our cattery at 219 S Grand Ave, Evansville, IN 47713."
         image={heroImg}

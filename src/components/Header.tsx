@@ -6,8 +6,6 @@ import Logo from './Logo';
 import { HeartIcon, CartIcon } from './Icons';
 import { navLinks } from '@/data/site';
 import { useCart } from '@/lib/cart';
-import { CHRISTMAS } from '@/lib/holiday';
-import HolidayLights from './christmas/HolidayLights';
 
 export default function Header() {
   const [scrolled, setScrolled]   = useState(false);
@@ -131,8 +129,6 @@ export default function Header() {
             </button>
           </div>
         </div>
-
-        {CHRISTMAS && <HolidayLights />}
       </header>
 
       {/*
